@@ -21,3 +21,5 @@ nav_order: 6
 *BMC Psychiatry*와 대한의사협회지 편집위원으로 활동하며, 식품의약품안전처와 보건복지부의 디지털 치료기기·디지털헬스 자문을 맡고 있습니다.
 
 [국문 이력서 보기]({{ '/cv/' | relative_url }}#ko) · [PDF 내려받기]({{ '/assets/pdf/CV_Chul-Hyun_Cho_KO.pdf' | relative_url }})
+
+{% include affiliations.liquid label='소속 기관' %}

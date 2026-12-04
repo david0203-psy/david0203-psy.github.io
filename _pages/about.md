@@ -6,7 +6,7 @@ subtitle: Psychiatrist · Professor, Korea University College of Medicine · Dir
 
 profile:
   align: right
-  image: prof_pic_placeholder.png # 사진을 assets/img/에 올린 뒤 파일 이름으로 바꾸세요
+  image: prof_pic.jpg
   image_circular: false
   more_info: >
     <p>Department of Psychiatry</p>
@@ -39,3 +39,5 @@ My research asks how everyday digital data can make psychiatric care earlier, mo
 I serve on the editorial boards of *BMC Psychiatry* and the *Journal of the Korean Medical Association*, and advise the Ministry of Food and Drug Safety and the Ministry of Health and Welfare on digital therapeutics and digital health.
 
 [한국어 소개]({{ '/ko/' | relative_url }}) · [CV]({{ '/cv/' | relative_url }})
+
+{% include affiliations.liquid %}

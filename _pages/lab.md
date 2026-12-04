@@ -66,6 +66,8 @@ Our partners include academic institutions, nonprofit organizations, and industr
 <a href="{{ lab.social.instagram }}">Instagram</a>
 </p>
 
+{% include affiliations.liquid %}
+
 <style>
 .lab-hero { text-align: center; margin: 0.5rem 0 1.5rem; }
 .lab-emblem { max-width: 420px; width: 100%; }

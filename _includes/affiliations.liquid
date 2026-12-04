@@ -1,0 +1,31 @@
+{% comment %}
+  소속 기관 로고 줄. 각 기관 공식 UI/HI 배포 파일에서 가져옴(assets/img/affiliations/README.md 참고).
+  사용: {% include affiliations.liquid %}  /  제목 숨기기: {% include affiliations.liquid title=false %}
+{% endcomment %}
+<div class="affil">
+  {% unless include.title == false %}<div class="affil-title">{{ include.label | default: 'Affiliations' }}</div>{% endunless %}
+  <div class="affil-row">
+    <a href="https://www.korea.ac.kr" target="_blank" rel="noopener" title="Korea University">
+      <img src="{{ '/assets/img/affiliations/korea-university.png' | relative_url }}" alt="Korea University" loading="lazy" style="height:46px">
+    </a>
+    <a href="https://medicine.korea.ac.kr" target="_blank" rel="noopener" title="Korea University College of Medicine">
+      <img src="{{ '/assets/img/affiliations/ku-college-of-medicine.png' | relative_url }}" alt="Korea University College of Medicine" loading="lazy" style="height:40px">
+    </a>
+    <a href="https://www.kumc.or.kr" target="_blank" rel="noopener" title="Korea University Medicine">
+      <img src="{{ '/assets/img/affiliations/ku-medicine.png' | relative_url }}" alt="Korea University Medicine" loading="lazy" style="height:46px">
+    </a>
+    <a href="https://anam.kumc.or.kr" target="_blank" rel="noopener" title="Korea University Anam Hospital">
+      <img src="{{ '/assets/img/affiliations/ku-anam-hospital.png' | relative_url }}" alt="Korea University Anam Hospital" loading="lazy" style="height:46px">
+    </a>
+  </div>
+</div>
+<style>
+.affil { margin: 2rem 0 0.5rem; padding-top: 1.1rem; border-top: 1px solid var(--global-divider-color); }
+.affil-title { font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--global-text-color-light); margin-bottom: 0.7rem; text-align: center; }
+.affil-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 18px 34px; }
+.affil-row a { display: inline-flex; align-items: center; border-radius: 8px; padding: 4px 6px; transition: opacity .15s; }
+.affil-row a:hover { opacity: .8; }
+.affil-row img { width: auto; max-width: 100%; display: block; }
+html[data-theme="dark"] .affil-row a { background: #fff; padding: 6px 10px; }
+@media (max-width: 576px) { .affil-row img { height: 34px !important; } }
+</style>
