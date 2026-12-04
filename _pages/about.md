@@ -19,7 +19,7 @@ social: true
 announcements:
   enabled: true
   scrollable: true
-  limit: 5
+  limit: 10
 
 latest_posts:
   enabled: false
@@ -27,14 +27,20 @@ latest_posts:
 
 I am a psychiatrist and professor at **Korea University College of Medicine** and **Korea University Anam Hospital**, with joint appointments in the Departments of Psychiatry, Biomedical Informatics, and Medical Education. I direct the **Smart Healthcare Research Center** at Anam Hospital and lead the [DCSP Lab]({{ '/lab/' | relative_url }}) (Digital Convergence & Social Psychiatry Lab).
 
-My research asks how everyday digital data can make psychiatric care earlier, more precise, and more accessible.
+My research asks how the data people generate every day — from phones, wearables, speech and sleep — can make psychiatric care earlier, more precise and more accessible, and how to turn those signals into tools that patients and clinicians can actually use.
 
-- **Digital psychiatry**: smartphone and wearable digital phenotyping for depression, anxiety, insomnia, ADHD, and obstructive sleep apnea
-- **Sleep and circadian rhythms**: chronobiology-informed assessment and intervention
-- **Machine learning in mental health**: state prediction and digital biomarkers from multimodal data
-- **Digital therapeutics (DTx)**: development and clinical validation
-- **VR and metaverse-based interventions**: immersive approaches to psychotherapy and mental health care
-- **Medical education**: interprofessional education and AI in clinical training
+- **Digital phenotyping & digital biomarkers** — smartphone, wearable, speech and EEG-lifelog signals that detect and forecast depression, anxiety, panic, insomnia, ADHD and sleep apnea; multimodal deep-phenotyping cohorts and open datasets
+- **Sleep, circadian rhythms & chronobiology** — circadian phase and rhythm stability in mood disorders, light at night, sleep-health measurement, and neuromodulation and sound-based approaches to insomnia
+- **AI for mental health care** — interpretable machine and deep learning for early warning, and the safe use of large language models and chatbots in psychiatric practice
+- **Digital therapeutics & immersive interventions** — clinical development of digital therapeutics for panic disorder, insomnia and mood-episode prevention; VR exposure therapy; avatar- and metaverse-based psychotherapy; neurofeedback
+- **Mood, anxiety & suicide across populations** — early-onset mood disorder cohorts, suicide risk, occupational mental health and nationwide population data
+- **Medical education** — interprofessional education and AI in clinical training
+
+### Research at a glance
+
+{% include research_overview.liquid %}
+
+The full overview — theme trends, collaborations, journals and most cited papers — is on the [lab page]({{ '/lab/' | relative_url }}#research-at-a-glance).
 
 I serve on the editorial boards of *BMC Psychiatry* and the *Journal of the Korean Medical Association*, and advise the Ministry of Food and Drug Safety and the Ministry of Health and Welfare on digital therapeutics and digital health.
 

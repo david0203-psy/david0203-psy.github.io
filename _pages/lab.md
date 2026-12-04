@@ -13,7 +13,7 @@ nav_order: 3
   <img src="{{ lab.emblem | relative_url }}" alt="{{ lab.name }} emblem" class="lab-emblem">
 </div>
 
-The **{{ lab.name }}** at Korea University explores where digital technology and psychiatry meet, and how the two can work together to improve mental health care. We study virtual reality, mobile apps, wearables, and artificial intelligence as new tools for diagnosis, treatment, and prevention. We also study the social and cultural factors that shape mental health, and how digital technology can reduce disparities and widen access to care.
+The **{{ lab.name }}** at Korea University studies where digital technology and psychiatry meet. We turn everyday data from smartphones, wearables, speech, EEG and sleep into digital biomarkers; use AI to predict and prevent relapse; and develop and clinically test digital therapeutics and immersive (VR and metaverse) interventions. We also study the social side of the digital age — how these technologies change mental health, clinical work and training, and how they can widen access to care.
 
 ## Research areas
 
@@ -22,11 +22,16 @@ The **{{ lab.name }}** at Korea University explores where digital technology and
   <div class="lab-area">
     <div class="lab-area-key">{{ a.keyword }}</div>
     <div class="lab-area-text">{{ a.text }}</div>
+    {% if a.papers %}<ul class="lab-area-papers">{% for d in a.papers %}{% assign p = site.data.research_overview.papers[d] %}{% if p %}<li><a href="https://doi.org/{{ d }}">{{ p.title }}</a> <span class="lab-muted">— <em>{{ p.journal }}</em>, {{ p.year }}</span></li>{% endif %}{% endfor %}</ul>{% endif %}
   </div>
 {% endfor %}
 </div>
 
-Current projects and funding are listed in the [CV]({{ '/cv/' | relative_url }}); papers are on the [publications]({{ '/publications/' | relative_url }}) page.
+Current projects and funding are listed in the [CV]({{ '/cv/' | relative_url }}); all papers are on the [publications]({{ '/publications/' | relative_url }}) page.
+
+## Research at a glance
+
+{% include research_overview.liquid mode="full" %}
 
 ## Members
 
@@ -72,10 +77,12 @@ Our partners include academic institutions, nonprofit organizations, and industr
 .lab-hero { text-align: center; margin: 0.5rem 0 1.5rem; }
 .lab-emblem { max-width: 420px; width: 100%; }
 html[data-theme="dark"] .lab-emblem { background: #fff; border-radius: 8px; padding: 6px 10px; }
-.lab-areas { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 0.5rem 0 1rem; }
+.lab-areas { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; margin: 0.5rem 0 1rem; }
 .lab-area { border: 1px solid var(--global-divider-color); border-radius: 8px; padding: 12px 14px; border-top: 3px solid transparent;
             border-image: linear-gradient(90deg,#e53950,#f5841f,#f6c818,#8cc63f,#26b9c9,#4f6fd8,#9b4fc4) 1 0 0 0; }
 .lab-area-key { font-weight: 600; margin-bottom: 4px; }
+.lab-area-papers { margin: 8px 0 0; padding-left: 1rem; font-size: 0.82rem; }
+.lab-area-papers li { margin-bottom: 4px; }
 .lab-area-text, .lab-muted { color: var(--global-text-color-light); font-size: 0.92rem; }
 .lab-members { list-style: none; padding-left: 0; }
 .lab-members li { margin-bottom: 10px; }

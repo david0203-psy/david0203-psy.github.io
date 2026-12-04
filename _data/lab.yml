@@ -13,14 +13,25 @@ social:
   instagram: https://www.instagram.com/dcspsychiatry_lab
 
 research_areas:
-  - keyword: Digital Phenotypes
-    text: Developing assessment and diagnostic technologies for mental health conditions using digital phenotypes.
-  - keyword: Digital Therapeutics
-    text: Developing basic technologies and medical verification for digital therapeutics and metaverse-based digital therapies through convergence research.
-  - keyword: Deep Phenotyping
-    text: Integrated analysis of mental health through deep phenotyping that combines digital phenotypes with biological, clinical, and environmental data.
-  - keyword: Socio-Psychiatric Impacts
-    text: Research on the socio-psychiatric impacts and problems of the digital age.
+  # 2026-12 개편: 2023–2026 논문·진행 과제 근거. papers는 _data/research_overview.json의 DOI(제목·저널·연도 자동 표시)
+  - keyword: Digital phenotyping & digital biomarkers
+    text: Continuous signals from smartphones, wearables, speech and EEG lifelogs are turned into digital biomarkers that detect and forecast depression, anxiety, panic, insomnia, ADHD and sleep apnea. We build multimodal deep-phenotyping cohorts and share open datasets.
+    papers: [10.1038/s41597-024-04147-6, 10.1136/bmjopen-2024-096773, 10.1038/s41598-026-53432-4]
+  - keyword: Sleep, circadian rhythms & chronobiology
+    text: Circadian phase and rhythm stability as drivers and markers of mood disorders, light exposure at night, sleep-health measurement in clinical and population cohorts, and neuromodulation and sound-based approaches to insomnia.
+    papers: [10.1016/j.ebiom.2024.105094, 10.1177/20552076261458929, 10.1016/j.sleep.2025.106579]
+  - keyword: AI for mental health care
+    text: Interpretable machine and deep learning for prediction and early warning, and how large language models and chatbots are entering psychiatric practice, including their safety and governance.
+    papers: [10.1038/s41746-024-01333-z, 10.2196/96556, 10.2196/65589]
+  - keyword: Digital therapeutics & immersive interventions
+    text: Developing and clinically validating digital therapeutics for panic disorder, insomnia and mood-episode prevention, together with VR exposure therapy, avatar- and metaverse-based psychotherapy, art–psychiatry convergence content and neurofeedback.
+    papers: [10.1176/appi.ajp.20251008, 10.1177/20552076261430230, 10.2196/85281]
+  - keyword: Mood, anxiety & suicide across populations
+    text: Early-onset mood disorder cohorts, suicide risk, occupational and community mental health, and nationwide data on environmental exposures and medical comorbidity.
+    papers: [10.1016/j.psychres.2024.115882, 10.30773/pi.2025.0445, 10.1016/j.ypmed.2025.108467]
+  - keyword: Socio-psychiatric impacts & medical education
+    text: How digital technology reshapes mental health, clinical work and training — from clinicians' experience of generative AI and the mental health of health professionals to interprofessional education with AI.
+    papers: [10.2196/94034, 10.1016/j.identj.2026.109705]
 
 members:
   - name: Chul-Hyun Cho
