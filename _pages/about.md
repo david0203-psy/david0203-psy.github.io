@@ -36,6 +36,6 @@ My research asks how everyday digital data can make psychiatric care earlier, mo
 - **VR and metaverse-based interventions**: immersive approaches to psychotherapy and mental health care
 - **Medical education**: interprofessional education and AI in clinical training
 
-I serve as Associate Editor of *BMC Psychiatry* and on the editorial board of the *Journal of the Korean Medical Association*, and advise the Ministry of Food and Drug Safety and the Ministry of Health and Welfare on digital therapeutics and digital health.
+I serve on the editorial boards of *BMC Psychiatry* and the *Journal of the Korean Medical Association*, and advise the Ministry of Food and Drug Safety and the Ministry of Health and Welfare on digital therapeutics and digital health.
 
 [한국어 소개]({{ '/ko/' | relative_url }}) · [CV]({{ '/cv/' | relative_url }})
