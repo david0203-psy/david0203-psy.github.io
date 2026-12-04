@@ -1,0 +1,82 @@
+---
+layout: page
+permalink: /lab/
+title: lab
+description: Digital Convergence & Social Psychiatry Lab (DCSP Lab), Korea University
+nav: true
+nav_order: 3
+---
+
+{% assign lab = site.data.lab %}
+
+<div class="lab-hero">
+  <img src="{{ lab.emblem | relative_url }}" alt="{{ lab.name }} emblem" class="lab-emblem">
+</div>
+
+The **{{ lab.name }}** at Korea University explores where digital technology and psychiatry meet, and how the two can work together to improve mental health care. We study virtual reality, mobile apps, wearables, and artificial intelligence as new tools for diagnosis, treatment, and prevention. We also study the social and cultural factors that shape mental health, and how digital technology can reduce disparities and widen access to care.
+
+## Research areas
+
+<div class="lab-areas">
+{% for a in lab.research_areas %}
+  <div class="lab-area">
+    <div class="lab-area-key">{{ a.keyword }}</div>
+    <div class="lab-area-text">{{ a.text }}</div>
+  </div>
+{% endfor %}
+</div>
+
+Current projects and funding are listed in the [CV]({{ '/cv/' | relative_url }}); papers are on the [publications]({{ '/publications/' | relative_url }}) page.
+
+## Members
+
+<ul class="lab-members">
+{% for m in lab.members %}{% if m.show %}
+  <li><strong>{{ m.name }}</strong> · {{ m.role }}<br><span class="lab-muted">{{ m.position }}</span></li>
+{% endif %}{% endfor %}
+</ul>
+
+We welcome researchers and students who want to work at the intersection of psychiatry, data science, and digital health. Please contact us by e-mail.
+
+## Collaborators
+
+Our partners include academic institutions, nonprofit organizations, and industry.
+
+<div class="lab-collab">
+  <div>
+    <h4>Academic</h4>
+    <ul>
+    {% for c in lab.collaborators.academic %}<li>{{ c.name }} <span class="lab-muted">— {{ c.affiliation }}</span></li>{% endfor %}
+    </ul>
+  </div>
+  <div>
+    <h4>Industry</h4>
+    <ul>
+    {% for c in lab.collaborators.industry %}<li>{{ c }}</li>{% endfor %}
+    </ul>
+  </div>
+</div>
+
+## Contact
+
+<p>
+{% for line in lab.address %}{{ line }}<br>{% endfor %}
+<a href="mailto:{{ lab.email }}">{{ lab.email }}</a> ·
+<a href="{{ lab.social.facebook }}">Facebook</a> ·
+<a href="{{ lab.social.instagram }}">Instagram</a>
+</p>
+
+<style>
+.lab-hero { text-align: center; margin: 0.5rem 0 1.5rem; }
+.lab-emblem { max-width: 420px; width: 100%; }
+html[data-theme="dark"] .lab-emblem { background: #fff; border-radius: 8px; padding: 6px 10px; }
+.lab-areas { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 0.5rem 0 1rem; }
+.lab-area { border: 1px solid var(--global-divider-color); border-radius: 8px; padding: 12px 14px; border-top: 3px solid transparent;
+            border-image: linear-gradient(90deg,#e53950,#f5841f,#f6c818,#8cc63f,#26b9c9,#4f6fd8,#9b4fc4) 1 0 0 0; }
+.lab-area-key { font-weight: 600; margin-bottom: 4px; }
+.lab-area-text, .lab-muted { color: var(--global-text-color-light); font-size: 0.92rem; }
+.lab-members { list-style: none; padding-left: 0; }
+.lab-members li { margin-bottom: 10px; }
+.lab-collab { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; }
+@media (max-width: 640px) { .lab-collab { grid-template-columns: 1fr; } }
+</style>

@@ -1,0 +1,107 @@
+# DCSP Lab 정보. 기존 Google Sites(sites.google.com/view/digital-psychiatry)에서 옮겨 옴(2026-12-04).
+# 구성원: show: true인 사람만 표시. 2026-12-04 기준 기존 사이트 명단을 그대로 표시(교수님이 최종 수정 예정).
+name: Digital Convergence & Social Psychiatry Lab
+short: DCSP Lab
+emblem: /assets/img/dcsp-emblem.png
+email: dcs.psychiatry.lab@gmail.com
+address:
+  - Department of Psychiatry and Biomedical Informatics
+  - Korea University College of Medicine
+  - 73 Goryeodae-ro, Seongbuk-gu, Seoul 02841, Republic of Korea
+social:
+  facebook: https://www.facebook.com/DCS.Psychiatry.lab
+  instagram: https://www.instagram.com/dcspsychiatry_lab
+
+research_areas:
+  - keyword: Digital Phenotypes
+    text: Developing assessment and diagnostic technologies for mental health conditions using digital phenotypes.
+  - keyword: Digital Therapeutics
+    text: Developing basic technologies and medical verification for digital therapeutics and metaverse-based digital therapies through convergence research.
+  - keyword: Deep Phenotyping
+    text: Integrated analysis of mental health through deep phenotyping that combines digital phenotypes with biological, clinical, and environmental data.
+  - keyword: Socio-Psychiatric Impacts
+    text: Research on the socio-psychiatric impacts and problems of the digital age.
+
+members:
+  - name: Chul-Hyun Cho
+    role: Principal Investigator
+    position: Professor, Department of Psychiatry & Department of Biomedical Informatics, Korea University College of Medicine
+    show: true
+  # --- 아래는 기존 Google Sites 명단(2026-12-04 이관). 바뀐 사람은 고치거나 show: false ---
+  - name: Seul-Ki Lee
+    role: Research Staff
+    position: Department of Psychiatry, Korea University College of Medicine
+    show: true
+  - name: Sojin Yoon
+    role: Research Staff
+    position: Department of Psychiatry, Korea University College of Medicine; Ph.D. student, Department of Education, Korea University
+    show: true
+  - name: Seon-Min Kim
+    role: Research Staff
+    position: Department of Psychiatry, Korea University College of Medicine
+    show: true
+  - name: Joo-an Cho
+    role: Research Staff
+    position: Department of Psychiatry, Korea University College of Medicine
+    show: true
+  - name: Jang Byeol
+    role: Research Staff
+    position: Department of Psychiatry, Korea University College of Medicine
+    show: true
+  - name: Hyungju Kim
+    role: Student Research Staff
+    position: Ph.D. candidate, Department of Industrial and Management Engineering, Korea University
+    show: true
+  - name: Jin-gyeong Jeong
+    role: Student Research Staff
+    position: Korea University College of Medicine
+    show: true
+  - name: Yoonseo Jeon
+    role: Student Research Staff
+    position: Korea University College of Medicine
+    show: true
+  - name: Minji Kim
+    role: Student Research Staff
+    position: Korea University College of Medicine
+    show: true
+  - name: Emma Matsushita
+    role: Visiting Student Research Staff
+    position: Keio University School of Medicine
+    show: true
+
+collaborators:
+  academic:
+    - { name: Sun Jae Jung, affiliation: Yonsei University College of Medicine }
+    - { name: Yu Rang Park, affiliation: Yonsei University College of Medicine }
+    - { name: Seung Pil Pack, affiliation: "Department of Biotechnology and Bioinformatics, Korea University" }
+    - { name: Ji-Won Hur, affiliation: "Department of Psychology, Korea University" }
+    - { name: Minseok Seo, affiliation: "Department of Computer Convergence Software, Korea University" }
+    - { name: Chung Yean Cho, affiliation: "Department of Multimedia, Korea National University of Arts" }
+    - { name: Dooyoung Jung, affiliation: "School of Digital Humanities and Computational Social Sciences, KAIST" }
+    - { name: Hwang Kim, affiliation: "Department of Design, UNIST" }
+    - { name: HwaMin Lee, affiliation: "Department of Biomedical Informatics, Korea University" }
+    - { name: Kwang-Yeon Choi, affiliation: "Department of Psychiatry, Chungnam National University" }
+    - { name: Min-Sup Shin, affiliation: "Department of Psychiatry, Seoul National University College of Medicine" }
+    - { name: Yea Eun Kang, affiliation: "Division of Endocrinology & Metabolism, Chungnam National University" }
+    - { name: Ahyoung Kim, affiliation: Electronics and Telecommunications Research Institute (ETRI) }
+    - { name: Sooyeon (Aly) Suh, affiliation: "Department of Psychology, Sungshin Women's University" }
+    - { name: Jae Kyoung Kim, affiliation: "Department of Mathematical Sciences, KAIST; IBS Biomedical Mathematics Group" }
+    - { name: Uichin Lee, affiliation: "School of Computing, KAIST" }
+    - { name: Chan-Mo Yang, affiliation: "Department of Psychiatry, Wonkwang University College of Medicine" }
+    - { name: Sung Joon Cho, affiliation: "Department of Psychiatry, Kangbuk Samsung Hospital, Sungkyunkwan University School of Medicine" }
+    - { name: Yoosuk An, affiliation: "Department of Psychiatry, Seoul National University Hospital; National Traffic Injury Rehabilitation Hospital" }
+    - { name: Sanghoun Song, affiliation: "Department of Linguistics, Korea University" }
+    - { name: Seogsong Jeong, affiliation: "Department of Biomedical Informatics, Korea University College of Medicine" }
+  industry:
+    - Digital Healthcare Partners
+    - LumanLab Inc.
+    - LUPLE
+    - Kakao Healthcare
+    - SoftNet
+    - MediMind
+    - AIMMED
+    - HUCIRCADIAN
+    - Scatter Lab
+    - Companoid Labs
+    - Batoners
+    - J2YSOFT
