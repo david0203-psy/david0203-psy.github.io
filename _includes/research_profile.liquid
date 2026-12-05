@@ -1,0 +1,226 @@
+{% comment %}
+  게재 학술지 색인·JCR 지표와 연구 주제 시각화. 데이터: _data/research_overview.json (research-hub tools/pub_analytics.py + journal_topic.py)
+  사용: {% include research_profile.liquid %}                 → 요약(학술지 지표 + 색인 분포 + 워드 클라우드)
+        {% include research_profile.liquid mode="full" %}     → 전체(+ JIF 분포, 사분위, 학술지 표, 기술×질환 매트릭스, 주제 연결망, 키워드 추이)
+        lang="ko" 로 한국어 라벨
+{% endcomment %}
+{% assign ov = site.data.research_overview %}
+{% assign full = false %}{% if include.mode == "full" %}{% assign full = true %}{% endif %}
+{% assign ko = false %}{% if include.lang == "ko" %}{% assign ko = true %}{% endif %}
+{% assign uid = include.mode | default: "compact" | append: include.lang %}
+{% assign ix = ov.index.counts %}
+<div class="rpf" id="rpf-{{ uid }}">
+  <h4 class="rpf-h">{% if ko %}어디에 발표했나 — 게재 학술지{% else %}Where the work is published{% endif %}</h4>
+  <div class="rov-kpis">
+    <div class="rov-kpi"><div class="rov-num">{{ ix["SCIE/SSCI"] }}</div><div class="rov-lab">{% if ko %}SCIE·SSCI 학술지 논문{% else %}Papers in SCIE/SSCI journals{% endif %}</div></div>
+    <div class="rov-kpi"><div class="rov-num">{{ ov.jcr.quartiles.Q1 }}</div><div class="rov-lab">{% if ko %}JCR 상위 25%(Q1) 학술지 논문{% else %}Papers in JCR Q1 journals{% endif %}</div></div>
+    <div class="rov-kpi"><div class="rov-num">{{ ov.jcr.papers_jif_ge5 }}</div><div class="rov-lab">{% if ko %}JIF 5 이상 학술지 논문{% else %}Papers in journals with JIF ≥ 5{% endif %}</div></div>
+    <div class="rov-kpi"><div class="rov-num">{{ ov.jcr.median_jif }}</div><div class="rov-lab">{% if ko %}게재 학술지 JIF 중앙값{% else %}Median JIF of publishing journals{% endif %}</div></div>
+    <div class="rov-kpi"><div class="rov-num">{{ ov.index.lead["SCIE/SSCI"] }}</div><div class="rov-lab">{% if ko %}SCIE·SSCI 중 제1·교신저자 논문{% else %}SCIE/SSCI papers as first or corresponding author{% endif %}</div></div>
+  </div>
+  <div class="rov-grid">
+    <figure class="rov-card rov-wide"><figcaption>{% if ko %}연도별 논문 — 게재 학술지 색인 (게재 연도 기준, 논문당 최고 등급 하나){% else %}Papers per year by journal index (status in the publication year; each paper counted once){% endif %}</figcaption><div class="rov-canvas"><canvas data-chart="tier"></canvas></div></figure>
+    {% if full %}
+    <figure class="rov-card"><figcaption>{% if ko %}게재 학술지의 JCR 사분위 (논문 수){% else %}JCR quartile of the publishing journal (papers){% endif %}</figcaption><div class="rov-canvas"><canvas data-chart="quart"></canvas></div></figure>
+    <figure class="rov-card"><figcaption>{% if ko %}게재 학술지의 영향력 지수(JIF) 분포 (논문 수){% else %}Journal Impact Factor of the publishing journal (papers){% endif %}</figcaption><div class="rov-canvas"><canvas data-chart="jifbins"></canvas></div></figure>
+    <figure class="rov-card rov-wide"><figcaption>{% if ko %}게재 학술지 목록 (JIF 높은 순){% else %}Publishing journals (by JIF){% endif %}</figcaption>
+      <div class="rpf-jt"><table><thead><tr><th>{% if ko %}학술지{% else %}Journal{% endif %}</th><th>{% if ko %}색인{% else %}Index{% endif %}</th><th>JIF</th><th>{% if ko %}사분위{% else %}Quartile{% endif %}</th><th>{% if ko %}논문{% else %}Papers{% endif %}</th></tr></thead><tbody>
+      {% for j in ov.jcr.journals %}<tr><td>{{ j.name }}</td><td>{{ j.index }}</td><td class="num">{% if j.jif %}{{ j.jif }}{% else %}–{% endif %}</td><td>{{ j.q | default: "–" }}</td><td class="num">{{ j.papers }}</td></tr>{% endfor %}
+      </tbody></table></div>
+    </figure>
+    {% endif %}
+  </div>
+
+  <h4 class="rpf-h">{% if ko %}무엇을 연구하나 — 주제 지도{% else %}What the work is about{% endif %}</h4>
+  <div class="rov-grid">
+    <figure class="rov-card rov-wide"><figcaption>{% if ko %}연구 키워드 (글자 크기 = 해당 논문 수){% else %}Research keywords (size = number of papers){% endif %}</figcaption>
+      <div class="rpf-cloud" data-viz="cloud" role="img" aria-label="{% if ko %}연구 키워드 워드 클라우드{% else %}Word cloud of research keywords{% endif %}"></div>
+      <div class="rpf-legend"><span class="rpf-sw rpf-sw-c"></span>{% if ko %}질환·상태{% else %}Conditions{% endif %}<span class="rpf-sw rpf-sw-a"></span>{% if ko %}기술·방법{% else %}Technologies and methods{% endif %}</div>
+    </figure>
+    {% if full %}
+    <figure class="rov-card rov-wide"><figcaption>{% if ko %}기술·방법 × 질환 — 함께 다룬 논문 수{% else %}Technologies and methods × conditions — papers combining both{% endif %}</figcaption><div class="rpf-matrix" data-viz="matrix"></div></figure>
+    <figure class="rov-card rov-wide"><figcaption>{% if ko %}연구 주제 연결망 (선 굵기 = 두 주제를 함께 다룬 논문 수){% else %}How the themes connect (line width = papers sharing both themes){% endif %}</figcaption><div class="rpf-net" data-viz="net"></div></figure>
+    <figure class="rov-card rov-wide"><figcaption>{% if ko %}주요 키워드의 시기별 변화 (논문 수){% else %}Top keywords over time (papers per period){% endif %}</figcaption><div class="rov-heat" data-viz="trend"></div></figure>
+    {% endif %}
+  </div>
+
+  <details class="rov-table"><summary>{% if ko %}표로 보기{% else %}View as table{% endif %}</summary>
+    <table><thead><tr><th>{% if ko %}색인{% else %}Index{% endif %}</th><th>{% if ko %}논문{% else %}Papers{% endif %}</th><th>{% if ko %}제1·교신{% else %}First/corr.{% endif %}</th></tr></thead><tbody>
+    {% for t in ov.index.order %}<tr><td>{{ t }}</td><td>{{ ov.index.counts[t] }}</td><td>{{ ov.index.lead[t] }}</td></tr>{% endfor %}</tbody></table>
+    <table><thead><tr><th>{% if ko %}사분위{% else %}Quartile{% endif %}</th><th>{% if ko %}논문{% else %}Papers{% endif %}</th><th>{% if ko %}제1·교신{% else %}First/corr.{% endif %}</th></tr></thead><tbody>
+    {% for q in ov.jcr.quartiles %}<tr><td>{{ q[0] }}</td><td>{{ q[1] }}</td><td>{{ ov.jcr.quartiles_lead[q[0]] }}</td></tr>{% endfor %}</tbody></table>
+    <table><thead><tr><th>{% if ko %}키워드{% else %}Keyword{% endif %}</th><th>{% if ko %}논문{% else %}Papers{% endif %}</th></tr></thead><tbody>
+    {% for c in ov.concepts %}<tr><td>{% if ko %}{{ c.ko }}{% else %}{{ c.name }}{% endif %}</td><td>{{ c.count }}</td></tr>{% endfor %}</tbody></table>
+  </details>
+  <p class="rov-note">{% if ko %}
+    색인은 게재 연도에 학술지가 수록된 최고 등급 하나로 셈(Clarivate Master Journal List, 고려대 ScholarWorks 수록 연도, KCI). JIF와 사분위는 Journal Citation Reports {{ ov.jcr.year }}(최신판) 값으로, 개별 논문이 아닌 학술지의 지표임. 사분위는 학술지가 속한 분야 중 가장 높은 값. 키워드는 논문 제목과 OpenAlex 키워드를 통제 어휘로 분류.
+  {% else %}
+    Index: the highest index the journal held in the publication year (Clarivate Master Journal List, Korea University ScholarWorks coverage years, KCI). JIF and quartile come from Journal Citation Reports {{ ov.jcr.year }} (latest release) and describe the journal, not the article; the quartile is the best across the journal's categories. Keywords are matched from paper titles and OpenAlex keywords against a controlled vocabulary.
+  {% endif %}</p>
+</div>
+
+<script id="rpf-data-{{ uid }}" type="application/json">{{ ov | jsonify }}</script>
+<script>
+(function () {
+  var root = document.getElementById('rpf-{{ uid }}');
+  var D = JSON.parse(document.getElementById('rpf-data-{{ uid }}').textContent);
+  var KO = {{ ko }};
+  var NS = 'http://www.w3.org/2000/svg';
+  var PAL = { light: ['#257de0','#f47230','#00b894','#f2a600','#ee7fac','#008a17','#6a4ce2','#ec4647'],
+              dark:  ['#338ced','#e76624','#00a888','#d28e05','#e24d8b','#0aac23','#9887ef','#eb6263'] };
+  var TIER_KO = { 'SCIE/SSCI': 'SCIE·SSCI', 'ESCI': 'ESCI', 'Scopus': 'Scopus', 'KCI': 'KCI 등재(후보)', 'Conference': '학술대회 논문집', 'Other': '기타' };
+  var THEME_KO = {"Digital phenotyping & biomarkers":"디지털 표현형","Sleep & circadian rhythms":"수면·일주기리듬","AI for mental health":"정신건강 AI","Digital therapeutics & immersive care":"디지털 치료기기·VR","Mood, anxiety, stress & suicide":"기분·불안·자살","Psychosis & neurodevelopment":"정신증·신경발달","Education & public mental health":"교육·공공 정신건강"};
+  var THEME_EN = {"Digital phenotyping & biomarkers":"Digital phenotyping","Sleep & circadian rhythms":"Sleep & circadian","AI for mental health":"AI for mental health","Digital therapeutics & immersive care":"Digital therapeutics & VR","Mood, anxiety, stress & suicide":"Mood, anxiety & suicide","Psychosis & neurodevelopment":"Psychosis & neurodev.","Education & public mental health":"Education & public health"};
+  function mode() { return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light'; }
+  function css(v, fb) { var x = getComputedStyle(document.documentElement).getPropertyValue(v); return (x && x.trim()) || fb; }
+  function el(tag, attrs, parent) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+  function lab(c) { return KO ? c.ko : c.name; }
+  var charts = [];
+
+  function draw() {
+    var m = mode(), P = PAL[m];
+    var text = css('--global-text-color', m === 'dark' ? '#efefef' : '#191919');
+    var muted = css('--global-text-color-light', m === 'dark' ? '#9c9c9c' : '#666666');
+    var grid = m === 'dark' ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.07)';
+    var surface = css('--global-bg-color', m === 'dark' ? '#191919' : '#ffffff');
+    if (window.Chart) {
+      charts.forEach(function (c) { c.destroy(); }); charts = [];
+      Chart.defaults.color = muted; Chart.defaults.font.family = getComputedStyle(root).fontFamily; Chart.defaults.font.size = 12;
+      var tip = { backgroundColor: m === 'dark' ? '#2a2a2a' : '#ffffff', titleColor: text, bodyColor: text, borderColor: grid, borderWidth: 1 };
+      var legend = { display: true, position: 'bottom', labels: { color: text, boxWidth: 12, boxHeight: 12, useBorderRadius: true, borderRadius: 3 } };
+      var val = { beginAtZero: true, stacked: true, grid: { color: grid }, border: { display: false }, ticks: { precision: 0 } };
+      var cat = { stacked: true, grid: { display: false }, border: { color: grid }, ticks: { color: text } };
+      function mk(name, cfg) { var c = root.querySelector('[data-chart="' + name + '"]'); if (c) charts.push(new Chart(c, cfg)); }
+      var tiers = D.index.order.filter(function (t) { return D.index.counts[t] > 0; });
+      mk('tier', { type: 'bar', data: { labels: D.years, datasets: tiers.map(function (t) {
+          return { label: KO ? TIER_KO[t] : t, data: D.index.by_year[t], backgroundColor: P[D.index.order.indexOf(t)], borderColor: surface, borderWidth: { top: 2 }, borderRadius: 3 }; }) },
+        options: { responsive: true, maintainAspectRatio: false, animation: false, interaction: { mode: 'index', intersect: false },
+          scales: { x: cat, y: val }, plugins: { legend: legend, tooltip: tip } } });
+      var qs = ['Q1', 'Q2', 'Q3', 'Q4'];
+      mk('quart', { type: 'bar', data: { labels: qs, datasets: [
+          { label: KO ? '제1·교신저자' : 'First or corresponding author', data: qs.map(function (q) { return D.jcr.quartiles_lead[q]; }), backgroundColor: P[0], borderColor: surface, borderWidth: { top: 2 }, borderRadius: 3 },
+          { label: KO ? '공저자' : 'Co-author', data: qs.map(function (q) { return D.jcr.quartiles[q] - D.jcr.quartiles_lead[q]; }), backgroundColor: P[1], borderColor: surface, borderWidth: { top: 2 }, borderRadius: 3 } ] },
+        options: { responsive: true, maintainAspectRatio: false, animation: false, interaction: { mode: 'index', intersect: false },
+          scales: { x: cat, y: val }, plugins: { legend: legend, tooltip: tip } } });
+      mk('jifbins', { type: 'bar', data: { labels: D.jcr.bins.map(function (b) { return 'JIF ' + b[0]; }), datasets: [{ label: KO ? '논문 수' : 'Papers', data: D.jcr.bins.map(function (b) { return b[1]; }), backgroundColor: P[0], borderRadius: 4 }] },
+        options: { responsive: true, maintainAspectRatio: false, animation: false, interaction: { mode: 'index', intersect: false },
+          scales: { x: cat, y: val }, plugins: { legend: { display: false }, tooltip: tip } } });
+    }
+    cloud(P, text, muted); matrix(P, text, muted); net(P, text, muted, surface); trend();
+  }
+
+  // 워드 클라우드: 나선 배치 + 사각형 충돌 검사 (외부 라이브러리 없음)
+  function cloud(P, text, muted) {
+    var box = root.querySelector('[data-viz="cloud"]'); if (!box) return;
+    box.innerHTML = '';
+    var W = Math.max(320, box.clientWidth || 700), H = W < 520 ? 360 : 300;
+    var svg = el('svg', { viewBox: '0 0 ' + W + ' ' + H, width: '100%', height: H }, box);
+    var cs = D.concepts.slice(0, 34), max = cs[0].count, min = cs[cs.length - 1].count;
+    var placed = [], cx = W / 2, cy = H / 2;
+    var fam = getComputedStyle(root).fontFamily;
+    cs.forEach(function (c, i) {
+      var size = Math.round(12 + (W < 520 ? 18 : 26) * Math.sqrt((c.count - min) / Math.max(1, max - min)));
+      var t = el('text', { 'font-size': size, 'font-weight': c.count >= max * 0.45 ? 700 : 500, 'text-anchor': 'middle', 'dominant-baseline': 'central', 'font-family': fam }, svg);
+      t.textContent = lab(c);
+      t.setAttribute('fill', c.group === 'condition' ? P[0] : text);
+      var tt = el('title', {}, t); tt.textContent = lab(c) + ': ' + c.count + (KO ? '편' : ' papers');
+      var bb = t.getBBox(), w = bb.width + 6, h = bb.height + 2, ok = false;
+      for (var a = 0, r = 0; a < 900 && !ok; a += 1) {
+        r = 2.2 * Math.sqrt(a) * 3; var ang = a * 0.35;
+        var x = cx + r * Math.cos(ang) * 1.6, y = cy + r * Math.sin(ang) * 0.8;
+        if (x - w / 2 < 2 || x + w / 2 > W - 2 || y - h / 2 < 2 || y + h / 2 > H - 2) continue;
+        var hit = placed.some(function (p) { return Math.abs(p.x - x) * 2 < (p.w + w) && Math.abs(p.y - y) * 2 < (p.h + h); });
+        if (!hit) { ok = true; t.setAttribute('x', x); t.setAttribute('y', y); placed.push({ x: x, y: y, w: w, h: h }); }
+      }
+      if (!ok) svg.removeChild(t);
+    });
+  }
+
+  // 기술·방법 × 질환 버블 매트릭스
+  function matrix(P, text, muted) {
+    var box = root.querySelector('[data-viz="matrix"]'); if (!box) return;
+    var M = D.matrix, max = 0; M.values.forEach(function (r) { r.forEach(function (v) { max = Math.max(max, v); }); });
+    var h = '<table><thead><tr><th></th>' + M.cols.map(function (c) { return '<th><span>' + lab(c) + '</span></th>'; }).join('') + '</tr></thead><tbody>';
+    M.rows.forEach(function (r, i) {
+      h += '<tr><th scope="row">' + lab(r) + '</th>' + M.values[i].map(function (v, j) {
+        if (!v) return '<td></td>';
+        var d = Math.round(8 + 26 * Math.sqrt(v / max));
+        return '<td title="' + lab(r) + ' × ' + lab(M.cols[j]) + ': ' + v + '"><span class="rpf-bub" style="width:' + d + 'px;height:' + d + 'px;background:' + P[0] + '">' + (d >= 20 ? v : '') + '</span></td>';
+      }).join('') + '</tr>';
+    });
+    box.innerHTML = h + '</tbody></table>';
+  }
+
+  // 주제 연결망: 원형 배치, 선 굵기 = 공동 출현 논문 수
+  function net(P, text, muted, surface) {
+    var box = root.querySelector('[data-viz="net"]'); if (!box) return;
+    box.innerHTML = '';
+    var th = D.themes.filter(function (t) { return t.name !== 'Other clinical psychiatry'; });
+    var W = 900, H = 380, cx = W / 2, cy = H / 2 + 6, R = 128;
+    var svg = el('svg', { viewBox: '0 0 ' + W + ' ' + H, width: '100%' }, box);
+    var pos = {}, maxc = Math.max.apply(null, th.map(function (t) { return t.count; }));
+    th.forEach(function (t, i) { var a = -Math.PI / 2 + i * 2 * Math.PI / th.length; pos[t.name] = { x: cx + R * Math.cos(a) * 1.9, y: cy + R * Math.sin(a), a: a, c: t.count }; });
+    var links = D.theme_links.filter(function (l) { return pos[l.a] && pos[l.b]; }), maxl = Math.max.apply(null, links.map(function (l) { return l.n; }));
+    links.forEach(function (l) {
+      var w = 1 + 9 * l.n / maxl;
+      var ln = el('line', { x1: pos[l.a].x, y1: pos[l.a].y, x2: pos[l.b].x, y2: pos[l.b].y, stroke: P[0], 'stroke-opacity': 0.18 + 0.5 * l.n / maxl, 'stroke-width': w, 'stroke-linecap': 'round' }, svg);
+      var tt = el('title', {}, ln); tt.textContent = (KO ? THEME_KO[l.a] : THEME_EN[l.a]) + ' + ' + (KO ? THEME_KO[l.b] : THEME_EN[l.b]) + ': ' + l.n;
+    });
+    th.forEach(function (t) {
+      var p = pos[t.name], r = 8 + 18 * Math.sqrt(t.count / maxc);
+      var c = el('circle', { cx: p.x, cy: p.y, r: r, fill: P[0], stroke: surface, 'stroke-width': 2 }, svg);
+      var tt = el('title', {}, c); tt.textContent = (KO ? THEME_KO[t.name] : THEME_EN[t.name]) + ': ' + t.count;
+      var lx = p.x + Math.cos(p.a) * (r + 6), ly = p.y + Math.sin(p.a) * (r + 6);
+      var anchor = Math.abs(Math.cos(p.a)) < 0.3 ? 'middle' : (Math.cos(p.a) > 0 ? 'start' : 'end');
+      var tx = el('text', { x: lx, y: ly + (Math.sin(p.a) > 0.3 ? 10 : (Math.sin(p.a) < -0.3 ? -4 : 4)), 'text-anchor': anchor, 'font-size': 14, fill: text }, svg);
+      tx.textContent = (KO ? THEME_KO[t.name] : THEME_EN[t.name]) + ' ' + t.count;
+    });
+  }
+
+  // 키워드 × 시기 열지도
+  function trend() {
+    var box = root.querySelector('[data-viz="trend"]'); if (!box) return;
+    var T = D.concept_trend, max = 0; T.rows.forEach(function (r) { r.values.forEach(function (v) { max = Math.max(max, v); }); });
+    var h = '<table><thead><tr><th></th>' + T.periods.map(function (p) { return '<th>' + p + '</th>'; }).join('') + '</tr></thead><tbody>';
+    T.rows.forEach(function (r) {
+      h += '<tr><th scope="row">' + lab(r) + '</th>' + r.values.map(function (n) {
+        var a = n === 0 ? 0 : 0.12 + 0.88 * n / max;
+        return '<td title="' + lab(r) + ': ' + n + '"><span style="--a:' + a.toFixed(2) + '" class="' + (a > 0.55 ? 'hi' : '') + '">' + n + '</span></td>';
+      }).join('') + '</tr>';
+    });
+    box.innerHTML = h + '</tbody></table>';
+  }
+
+  var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { var m = mode(); cloud(PAL[m], css('--global-text-color', '#191919')); }, 200); });
+  function boot() { draw(); new MutationObserver(draw).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] }); }
+  if (window.Chart) { boot(); }
+  else {
+    var s = document.querySelector('script[data-rov-chartjs]');
+    if (!s) { s = document.createElement('script'); s.src = 'https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js'; s.setAttribute('data-rov-chartjs', ''); document.head.appendChild(s); }
+    s.addEventListener('load', boot);
+  }
+})();
+</script>
+<style>
+.rpf { margin: 1.4rem 0 1.5rem; }
+.rpf-h { font-size: 1.02rem; font-weight: 600; margin: 1.2rem 0 0.7rem; color: var(--global-text-color); }
+.rpf-cloud svg { display: block; }
+.rpf-legend { font-size: 0.8rem; color: var(--global-text-color-light); margin-top: 4px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.rpf-sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-left: 8px; }
+.rpf-sw-c { background: #257de0; } .rpf-sw-a { background: var(--global-text-color); }
+html[data-theme="dark"] .rpf-sw-c { background: #338ced; }
+.rpf-matrix { overflow-x: auto; }
+.rpf-matrix table { border-collapse: collapse; font-size: 0.78rem; margin: 0; width: 100%; }
+.rpf-matrix th, .rpf-matrix td { border: 0 !important; padding: 2px; text-align: center; }
+.rpf-matrix thead th { font-weight: 500; color: var(--global-text-color-light); vertical-align: bottom; height: 84px; }
+.rpf-matrix thead th span { display: inline-block; writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; }
+.rpf-matrix th[scope="row"] { text-align: right; font-weight: 500; color: var(--global-text-color); white-space: nowrap; padding-right: 8px; }
+.rpf-matrix td { height: 38px; min-width: 38px; border-top: 1px solid var(--global-divider-color) !important; }
+.rpf-bub { display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; color: #fff; font-size: 0.72rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.rpf-net svg { display: block; max-height: 400px; margin: 0 auto; }
+.rpf-jt { max-height: 420px; overflow: auto; }
+.rpf-jt table { width: 100%; font-size: 0.8rem; border-collapse: collapse; margin: 0; }
+.rpf-jt th { position: sticky; top: 0; background: var(--global-bg-color); text-align: left; font-weight: 600; }
+.rpf-jt th, .rpf-jt td { padding: 3px 6px; border-bottom: 1px solid var(--global-divider-color); }
+.rpf-jt .num { text-align: right; font-variant-numeric: tabular-nums; }
+</style>

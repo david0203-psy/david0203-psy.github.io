@@ -1371,5 +1371,1336 @@
    "year": 2026,
    "cites": 0
   }
- }
+ },
+ "index": {
+  "order": [
+   "SCIE/SSCI",
+   "ESCI",
+   "Scopus",
+   "KCI",
+   "Conference",
+   "Other"
+  ],
+  "counts": {
+   "SCIE/SSCI": 94,
+   "ESCI": 7,
+   "Scopus": 15,
+   "KCI": 14,
+   "Conference": 3,
+   "Other": 0
+  },
+  "lead": {
+   "SCIE/SSCI": 65,
+   "ESCI": 4,
+   "Scopus": 9,
+   "KCI": 6,
+   "Conference": 0,
+   "Other": 0
+  },
+  "by_year": {
+   "SCIE/SSCI": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    3,
+    7,
+    8,
+    4,
+    4,
+    6,
+    4,
+    6,
+    6,
+    10,
+    15,
+    18
+   ],
+   "ESCI": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    3
+   ],
+   "Scopus": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    3,
+    1,
+    3,
+    1,
+    1,
+    2,
+    1
+   ],
+   "KCI": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    3,
+    0,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "Conference": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "Other": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "note": "Each paper is counted once, in the highest index its journal had in the publication year (Web of Science: Clarivate Master Journal List and Korea University ScholarWorks coverage years; Scopus and KCI: ScholarWorks/KCI coverage)."
+ },
+ "jcr": {
+  "year": 2025,
+  "papers_with_jif": 101,
+  "median_jif": 3.8,
+  "papers_jif_ge5": 28,
+  "papers_jif_ge10": 6,
+  "lead_jif_ge5": 21,
+  "quartiles": {
+   "Q1": 48,
+   "Q2": 18,
+   "Q3": 33,
+   "Q4": 2
+  },
+  "quartiles_lead": {
+   "Q1": 35,
+   "Q2": 12,
+   "Q3": 20,
+   "Q4": 2
+  },
+  "bins": [
+   [
+    "<2",
+    7
+   ],
+   [
+    "2–3",
+    39
+   ],
+   [
+    "3–5",
+    27
+   ],
+   [
+    "5–10",
+    22
+   ],
+   [
+    "≥10",
+    6
+   ]
+  ],
+  "journals": [
+   {
+    "name": "npj Digital Medicine",
+    "papers": 1,
+    "jif": 18.0,
+    "q": "Q1",
+    "cat": "HEALTH CARE SCIENCES & SERVICES 1/194",
+    "index": "SCIE"
+   },
+   {
+    "name": "American Journal of Psychiatry",
+    "papers": 1,
+    "jif": 15.9,
+    "q": "Q1",
+    "cat": "PSYCHIATRY 4/293",
+    "index": "SCIE"
+   },
+   {
+    "name": "JMIR Medical Education",
+    "papers": 1,
+    "jif": 13.9,
+    "q": "Q1",
+    "cat": "EDUCATION, SCIENTIFIC DISCIPLINES 1/89",
+    "index": "SCIE"
+   },
+   {
+    "name": "JAMA Network Open",
+    "papers": 1,
+    "jif": 11.7,
+    "q": "Q1",
+    "cat": "MEDICINE, GENERAL & INTERNAL 15/336",
+    "index": "SCIE"
+   },
+   {
+    "name": "EBioMedicine",
+    "papers": 2,
+    "jif": 11.2,
+    "q": "Q1",
+    "cat": "MEDICINE, RESEARCH & EXPERIMENTAL 19/193",
+    "index": "SCIE"
+   },
+   {
+    "name": "British Journal of Psychiatry",
+    "papers": 1,
+    "jif": 8.5,
+    "q": "Q1",
+    "cat": "PSYCHIATRY 12/293",
+    "index": "SCIE"
+   },
+   {
+    "name": "Journal of Medical Internet Research",
+    "papers": 7,
+    "jif": 8.2,
+    "q": "Q1",
+    "cat": "MEDICAL INFORMATICS 4/54",
+    "index": "SCIE"
+   },
+   {
+    "name": "JMIR Mental Health",
+    "papers": 3,
+    "jif": 7.4,
+    "q": "Q1",
+    "cat": "PSYCHIATRY 20/293",
+    "index": "SCIE"
+   },
+   {
+    "name": "Scientific Data",
+    "papers": 1,
+    "jif": 7.2,
+    "q": "Q1",
+    "cat": "MULTIDISCIPLINARY SCIENCES 17/141",
+    "index": "SCIE"
+   },
+   {
+    "name": "Thyroid",
+    "papers": 1,
+    "jif": 6.6,
+    "q": "Q1",
+    "cat": "ENDOCRINOLOGY & METABOLISM 28/198",
+    "index": "SCIE"
+   },
+   {
+    "name": "Journal of Behavioral Addictions",
+    "papers": 1,
+    "jif": 6.3,
+    "q": "Q1",
+    "cat": "PSYCHIATRY 25/293",
+    "index": "SCIE"
+   },
+   {
+    "name": "Journal of Affective Disorders",
+    "papers": 3,
+    "jif": 5.7,
+    "q": "Q1",
+    "cat": "PSYCHIATRY 32/293",
+    "index": "SCIE"
+   },
+   {
+    "name": "International Dental Journal",
+    "papers": 1,
+    "jif": 5.2,
+    "q": "Q1",
+    "cat": "DENTISTRY, ORAL SURGERY & MEDICINE 14/165",
+    "index": "SCIE"
+   },
+   {
+    "name": "Psychological Medicine",
+    "papers": 1,
+    "jif": 5.2,
+    "q": "Q1",
+    "cat": "PSYCHIATRY 37/293",
+    "index": "SCIE"
+   },
+   {
+    "name": "Psychiatry Research",
+    "papers": 2,
+    "jif": 5.1,
+    "q": "Q1",
+    "cat": "PSYCHIATRY 38/293",
+    "index": "SCIE"
+   },
+   {
+    "name": "Endocrinology and Metabolism",
+    "papers": 1,
+    "jif": 5.1,
+    "q": "Q1",
+    "cat": "ENDOCRINOLOGY & METABOLISM 46/198",
+    "index": "SCIE"
+   },
+   {
+    "name": "Scientific Reports",
+    "papers": 6,
+    "jif": 4.9,
+    "q": "Q1",
+    "cat": "MULTIDISCIPLINARY SCIENCES 21/141",
+    "index": "SCIE"
+   },
+   {
+    "name": "Asian Journal of Psychiatry",
+    "papers": 1,
+    "jif": 4.9,
+    "q": "Q1",
+    "cat": "PSYCHIATRY 44/293",
+    "index": "SCIE"
+   },
+   {
+    "name": "Comprehensive Psychiatry",
+    "papers": 1,
+    "jif": 4.8,
+    "q": "Q1",
+    "cat": "PSYCHIATRY 47/293",
+    "index": "SCIE"
+   },
+   {
+    "name": "JMIR Serious Games",
+    "papers": 1,
+    "jif": 4.7,
+    "q": "Q1",
+    "cat": "HEALTH CARE SCIENCES & SERVICES 31/194",
+    "index": "SCIE"
+   },
+   {
+    "name": "Acta Psychiatrica Scandinavica",
+    "papers": 1,
+    "jif": 4.7,
+    "q": "Q1",
+    "cat": "PSYCHIATRY 50/293",
+    "index": "SCIE"
+   },
+   {
+    "name": "BMC Psychiatry",
+    "papers": 1,
+    "jif": 4.6,
+    "q": "Q1",
+    "cat": "PSYCHIATRY 52/293",
+    "index": "SCIE"
+   },
+   {
+    "name": "Progress in Neuro-Psychopharmacology and Biological Psychiatry",
+    "papers": 1,
+    "jif": 4.2,
+    "q": "Q1",
+    "cat": "CLINICAL NEUROLOGY 63/296",
+    "index": "SCIE"
+   },
+   {
+    "name": "Sleep Medicine",
+    "papers": 1,
+    "jif": 4.1,
+    "q": "Q1",
+    "cat": "CLINICAL NEUROLOGY 68/296",
+    "index": "SCIE"
+   },
+   {
+    "name": "Digital Health",
+    "papers": 3,
+    "jif": 3.9,
+    "q": "Q1",
+    "cat": "PUBLIC, ENVIRONMENTAL & OCCUPATIONAL HEALTH 84/445",
+    "index": "SCIE"
+   },
+   {
+    "name": "JMIR Human Factors",
+    "papers": 1,
+    "jif": 3.9,
+    "q": "Q1",
+    "cat": "HEALTH CARE SCIENCES & SERVICES 46/194",
+    "index": "ESCI"
+   },
+   {
+    "name": "Frontiers in Psychiatry",
+    "papers": 6,
+    "jif": 3.8,
+    "q": "Q2",
+    "cat": "PSYCHIATRY 75/293",
+    "index": "SCIE"
+   },
+   {
+    "name": "Internet Interventions",
+    "papers": 1,
+    "jif": 3.8,
+    "q": "Q1",
+    "cat": "PSYCHOLOGY, CLINICAL 27/185",
+    "index": "SCIE"
+   },
+   {
+    "name": "Journal of Psychosomatic Research",
+    "papers": 1,
+    "jif": 3.3,
+    "q": "Q2",
+    "cat": "PSYCHIATRY 97/293",
+    "index": "SCIE"
+   },
+   {
+    "name": "Journal of Korean Medical Science",
+    "papers": 1,
+    "jif": 3.2,
+    "q": "Q1",
+    "cat": "MEDICINE, GENERAL & INTERNAL 69/336",
+    "index": "SCIE"
+   },
+   {
+    "name": "Preventive Medicine",
+    "papers": 1,
+    "jif": 3.2,
+    "q": "Q1",
+    "cat": "MEDICINE, GENERAL & INTERNAL 69/336",
+    "index": "SCIE"
+   },
+   {
+    "name": "BMC Nephrology",
+    "papers": 1,
+    "jif": 2.9,
+    "q": "Q2",
+    "cat": "UROLOGY & NEPHROLOGY 46/134",
+    "index": "SCIE"
+   },
+   {
+    "name": "Brain and Behavior",
+    "papers": 2,
+    "jif": 2.8,
+    "q": "Q2",
+    "cat": "BEHAVIORAL SCIENCES 18/57",
+    "index": "SCIE"
+   },
+   {
+    "name": "Depression and Anxiety",
+    "papers": 1,
+    "jif": 2.7,
+    "q": "Q2",
+    "cat": "PSYCHIATRY 134/293",
+    "index": "SCIE"
+   },
+   {
+    "name": "Chronobiology International",
+    "papers": 5,
+    "jif": 2.5,
+    "q": "Q2",
+    "cat": "BIOLOGY 38/106",
+    "index": "SCIE"
+   },
+   {
+    "name": "BMJ Open",
+    "papers": 1,
+    "jif": 2.5,
+    "q": "Q2",
+    "cat": "MEDICINE, GENERAL & INTERNAL 92/336",
+    "index": "SCIE"
+   },
+   {
+    "name": "Sleep and Breathing",
+    "papers": 1,
+    "jif": 2.4,
+    "q": "Q3",
+    "cat": "CLINICAL NEUROLOGY 168/296",
+    "index": "SCIE"
+   },
+   {
+    "name": "Trials",
+    "papers": 1,
+    "jif": 2.1,
+    "q": "Q3",
+    "cat": "MEDICINE, RESEARCH & EXPERIMENTAL 122/193",
+    "index": "SCIE"
+   },
+   {
+    "name": "Psychiatry Investigation",
+    "papers": 27,
+    "jif": 2.0,
+    "q": "Q3",
+    "cat": "PSYCHIATRY 181/293",
+    "index": "SCIE"
+   },
+   {
+    "name": "Nordic Journal of Psychiatry",
+    "papers": 1,
+    "jif": 1.5,
+    "q": "Q4",
+    "cat": "PSYCHIATRY 220/293",
+    "index": "SCIE"
+   },
+   {
+    "name": "Women's Health Nursing",
+    "papers": 1,
+    "jif": 1.2,
+    "q": "Q3",
+    "cat": "NURSING 137/194",
+    "index": "ESCI"
+   },
+   {
+    "name": "Measurement: Interdisciplinary Research and Perspectives",
+    "papers": 1,
+    "jif": 1.1,
+    "q": "Q2",
+    "cat": "SOCIAL SCIENCES, INTERDISCIPLINARY 131/277",
+    "index": "ESCI"
+   },
+   {
+    "name": "Psychiatric Annals",
+    "papers": 1,
+    "jif": 0.8,
+    "q": "Q4",
+    "cat": "PSYCHIATRY 254/293",
+    "index": "SSCI"
+   },
+   {
+    "name": "Journal of the Korean Medical Association",
+    "papers": 3,
+    "jif": 0.5,
+    "q": "Q3",
+    "cat": "MEDICINE, GENERAL & INTERNAL 241/336",
+    "index": "ESCI"
+   },
+   {
+    "name": "Chronobiology in Medicine",
+    "papers": 15,
+    "jif": null,
+    "q": null,
+    "cat": null,
+    "index": "Scopus"
+   },
+   {
+    "name": "Sleep Medicine and Psychophysiology",
+    "papers": 8,
+    "jif": null,
+    "q": null,
+    "cat": null,
+    "index": "KCI"
+   },
+   {
+    "name": "Korean Journal of Schizophrenia Research",
+    "papers": 3,
+    "jif": null,
+    "q": null,
+    "cat": null,
+    "index": "KCI"
+   },
+   {
+    "name": "The Korean Journal of Rehabilitation Psychology",
+    "papers": 1,
+    "jif": null,
+    "q": null,
+    "cat": null,
+    "index": "KCI"
+   },
+   {
+    "name": "Korean Journal of Health Psychology",
+    "papers": 1,
+    "jif": null,
+    "q": null,
+    "cat": null,
+    "index": "KCI"
+   },
+   {
+    "name": "Korean Journal of Stress Research",
+    "papers": 1,
+    "jif": null,
+    "q": null,
+    "cat": null,
+    "index": "KCI"
+   }
+  ],
+  "note": "Journal Impact Factor and best quartile from Journal Citation Reports (JCR year 2025). The JIF describes the journal, not the individual article."
+ },
+ "concepts": [
+  {
+   "name": "Circadian rhythm",
+   "ko": "일주기리듬",
+   "group": "approach",
+   "count": 46
+  },
+  {
+   "name": "Depression",
+   "ko": "우울",
+   "group": "condition",
+   "count": 45
+  },
+  {
+   "name": "Sleep",
+   "ko": "수면",
+   "group": "approach",
+   "count": 43
+  },
+  {
+   "name": "Mood disorders",
+   "ko": "기분장애",
+   "group": "condition",
+   "count": 29
+  },
+  {
+   "name": "Wearables",
+   "ko": "웨어러블",
+   "group": "approach",
+   "count": 28
+  },
+  {
+   "name": "Bipolar disorder",
+   "ko": "양극성장애",
+   "group": "condition",
+   "count": 25
+  },
+  {
+   "name": "Anxiety",
+   "ko": "불안",
+   "group": "condition",
+   "count": 23
+  },
+  {
+   "name": "Machine learning & AI",
+   "ko": "머신러닝·AI",
+   "group": "approach",
+   "count": 23
+  },
+  {
+   "name": "Genetics",
+   "ko": "유전학",
+   "group": "approach",
+   "count": 23
+  },
+  {
+   "name": "Smartphone & apps",
+   "ko": "스마트폰·앱",
+   "group": "approach",
+   "count": 20
+  },
+  {
+   "name": "Physiology & HRV",
+   "ko": "생리신호·심박",
+   "group": "approach",
+   "count": 20
+  },
+  {
+   "name": "Insomnia",
+   "ko": "불면증",
+   "group": "condition",
+   "count": 19
+  },
+  {
+   "name": "Nationwide & cohort data",
+   "ko": "전국 자료·코호트",
+   "group": "approach",
+   "count": 18
+  },
+  {
+   "name": "Digital phenotyping",
+   "ko": "디지털 표현형",
+   "group": "approach",
+   "count": 17
+  },
+  {
+   "name": "Psychometrics",
+   "ko": "척도 개발·타당화",
+   "group": "approach",
+   "count": 16
+  },
+  {
+   "name": "Stress & burnout",
+   "ko": "스트레스",
+   "group": "condition",
+   "count": 12
+  },
+  {
+   "name": "Virtual reality & metaverse",
+   "ko": "가상현실·메타버스",
+   "group": "approach",
+   "count": 12
+  },
+  {
+   "name": "Light exposure",
+   "ko": "빛 노출",
+   "group": "approach",
+   "count": 12
+  },
+  {
+   "name": "Schizophrenia & psychosis",
+   "ko": "조현병·정신증",
+   "group": "condition",
+   "count": 10
+  },
+  {
+   "name": "Suicide",
+   "ko": "자살",
+   "group": "condition",
+   "count": 9
+  },
+  {
+   "name": "Restless legs",
+   "ko": "하지불안증후군",
+   "group": "condition",
+   "count": 9
+  },
+  {
+   "name": "Digital therapeutics",
+   "ko": "디지털 치료기기",
+   "group": "approach",
+   "count": 9
+  },
+  {
+   "name": "Clinical trials",
+   "ko": "임상시험",
+   "group": "approach",
+   "count": 8
+  },
+  {
+   "name": "Social anxiety",
+   "ko": "사회불안",
+   "group": "condition",
+   "count": 8
+  },
+  {
+   "name": "Addictive behaviors",
+   "ko": "중독·과사용",
+   "group": "condition",
+   "count": 7
+  },
+  {
+   "name": "Seasonality",
+   "ko": "계절성",
+   "group": "condition",
+   "count": 7
+  },
+  {
+   "name": "Neuromodulation & imaging",
+   "ko": "뇌자극·뇌영상",
+   "group": "approach",
+   "count": 6
+  },
+  {
+   "name": "Qualitative & UX",
+   "ko": "질적연구·사용자 경험",
+   "group": "approach",
+   "count": 6
+  },
+  {
+   "name": "Health professionals",
+   "ko": "보건의료인",
+   "group": "approach",
+   "count": 5
+  },
+  {
+   "name": "Panic disorder",
+   "ko": "공황장애",
+   "group": "condition",
+   "count": 5
+  },
+  {
+   "name": "Dementia & cognition",
+   "ko": "인지·치매",
+   "group": "condition",
+   "count": 5
+  },
+  {
+   "name": "Sleep apnea",
+   "ko": "수면무호흡",
+   "group": "condition",
+   "count": 4
+  },
+  {
+   "name": "Chatbots & generative AI",
+   "ko": "챗봇·생성형 AI",
+   "group": "approach",
+   "count": 3
+  },
+  {
+   "name": "ADHD",
+   "ko": "ADHD",
+   "group": "condition",
+   "count": 3
+  },
+  {
+   "name": "Medical education",
+   "ko": "의학교육",
+   "group": "approach",
+   "count": 2
+  },
+  {
+   "name": "Trauma & PTSD",
+   "ko": "외상·PTSD",
+   "group": "condition",
+   "count": 2
+  },
+  {
+   "name": "Loneliness",
+   "ko": "외로움",
+   "group": "condition",
+   "count": 1
+  }
+ ],
+ "concept_trend": {
+  "periods": [
+   "≤2015",
+   "2016–18",
+   "2019–21",
+   "2022–24",
+   "2025–"
+  ],
+  "rows": [
+   {
+    "name": "Circadian rhythm",
+    "ko": "일주기리듬",
+    "values": [
+     4,
+     10,
+     11,
+     12,
+     9
+    ]
+   },
+   {
+    "name": "Depression",
+    "ko": "우울",
+    "values": [
+     1,
+     7,
+     9,
+     11,
+     17
+    ]
+   },
+   {
+    "name": "Sleep",
+    "ko": "수면",
+    "values": [
+     1,
+     10,
+     4,
+     10,
+     18
+    ]
+   },
+   {
+    "name": "Mood disorders",
+    "ko": "기분장애",
+    "values": [
+     1,
+     7,
+     4,
+     11,
+     6
+    ]
+   },
+   {
+    "name": "Wearables",
+    "ko": "웨어러블",
+    "values": [
+     0,
+     3,
+     3,
+     10,
+     12
+    ]
+   },
+   {
+    "name": "Bipolar disorder",
+    "ko": "양극성장애",
+    "values": [
+     1,
+     8,
+     4,
+     7,
+     5
+    ]
+   },
+   {
+    "name": "Anxiety",
+    "ko": "불안",
+    "values": [
+     0,
+     1,
+     7,
+     5,
+     10
+    ]
+   },
+   {
+    "name": "Machine learning & AI",
+    "ko": "머신러닝·AI",
+    "values": [
+     0,
+     0,
+     3,
+     5,
+     15
+    ]
+   },
+   {
+    "name": "Genetics",
+    "ko": "유전학",
+    "values": [
+     7,
+     7,
+     6,
+     1,
+     2
+    ]
+   },
+   {
+    "name": "Smartphone & apps",
+    "ko": "스마트폰·앱",
+    "values": [
+     0,
+     0,
+     3,
+     7,
+     10
+    ]
+   },
+   {
+    "name": "Physiology & HRV",
+    "ko": "생리신호·심박",
+    "values": [
+     0,
+     2,
+     3,
+     2,
+     13
+    ]
+   },
+   {
+    "name": "Insomnia",
+    "ko": "불면증",
+    "values": [
+     1,
+     0,
+     3,
+     5,
+     10
+    ]
+   },
+   {
+    "name": "Nationwide & cohort data",
+    "ko": "전국 자료·코호트",
+    "values": [
+     0,
+     3,
+     4,
+     6,
+     5
+    ]
+   },
+   {
+    "name": "Digital phenotyping",
+    "ko": "디지털 표현형",
+    "values": [
+     0,
+     0,
+     2,
+     5,
+     10
+    ]
+   }
+  ]
+ },
+ "matrix": {
+  "rows": [
+   {
+    "name": "Wearables",
+    "ko": "웨어러블"
+   },
+   {
+    "name": "Smartphone & apps",
+    "ko": "스마트폰·앱"
+   },
+   {
+    "name": "Machine learning & AI",
+    "ko": "머신러닝·AI"
+   },
+   {
+    "name": "Chatbots & generative AI",
+    "ko": "챗봇·생성형 AI"
+   },
+   {
+    "name": "Virtual reality & metaverse",
+    "ko": "가상현실·메타버스"
+   },
+   {
+    "name": "Digital therapeutics",
+    "ko": "디지털 치료기기"
+   },
+   {
+    "name": "Circadian rhythm",
+    "ko": "일주기리듬"
+   },
+   {
+    "name": "Genetics",
+    "ko": "유전학"
+   },
+   {
+    "name": "Light exposure",
+    "ko": "빛 노출"
+   },
+   {
+    "name": "Physiology & HRV",
+    "ko": "생리신호·심박"
+   },
+   {
+    "name": "Nationwide & cohort data",
+    "ko": "전국 자료·코호트"
+   },
+   {
+    "name": "Clinical trials",
+    "ko": "임상시험"
+   }
+  ],
+  "cols": [
+   {
+    "name": "Depression",
+    "ko": "우울"
+   },
+   {
+    "name": "Bipolar disorder",
+    "ko": "양극성장애"
+   },
+   {
+    "name": "Anxiety",
+    "ko": "불안"
+   },
+   {
+    "name": "Insomnia",
+    "ko": "불면증"
+   },
+   {
+    "name": "Sleep apnea",
+    "ko": "수면무호흡"
+   },
+   {
+    "name": "Restless legs",
+    "ko": "하지불안증후군"
+   },
+   {
+    "name": "ADHD",
+    "ko": "ADHD"
+   },
+   {
+    "name": "Schizophrenia & psychosis",
+    "ko": "조현병·정신증"
+   },
+   {
+    "name": "Suicide",
+    "ko": "자살"
+   },
+   {
+    "name": "Stress & burnout",
+    "ko": "스트레스"
+   }
+  ],
+  "values": [
+   [
+    13,
+    6,
+    4,
+    8,
+    2,
+    2,
+    1,
+    1,
+    0,
+    3
+   ],
+   [
+    13,
+    5,
+    5,
+    5,
+    2,
+    2,
+    0,
+    1,
+    0,
+    2
+   ],
+   [
+    11,
+    3,
+    4,
+    2,
+    1,
+    1,
+    1,
+    0,
+    1,
+    2
+   ],
+   [
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    2,
+    0,
+    9,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    2,
+    3,
+    4,
+    0,
+    0,
+    2,
+    1,
+    0,
+    0
+   ],
+   [
+    18,
+    13,
+    3,
+    6,
+    0,
+    3,
+    1,
+    2,
+    1,
+    3
+   ],
+   [
+    4,
+    6,
+    1,
+    0,
+    0,
+    6,
+    0,
+    6,
+    0,
+    1
+   ],
+   [
+    2,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    6,
+    3,
+    7,
+    5,
+    1,
+    2,
+    0,
+    0,
+    0,
+    5
+   ],
+   [
+    13,
+    9,
+    0,
+    2,
+    0,
+    2,
+    0,
+    1,
+    3,
+    2
+   ],
+   [
+    4,
+    2,
+    5,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ]
+ },
+ "theme_links": [
+  {
+   "a": "Mood, anxiety, stress & suicide",
+   "b": "Sleep & circadian rhythms",
+   "n": 21
+  },
+  {
+   "a": "Digital phenotyping & biomarkers",
+   "b": "Sleep & circadian rhythms",
+   "n": 14
+  },
+  {
+   "a": "AI for mental health",
+   "b": "Mood, anxiety, stress & suicide",
+   "n": 14
+  },
+  {
+   "a": "Digital phenotyping & biomarkers",
+   "b": "Mood, anxiety, stress & suicide",
+   "n": 13
+  },
+  {
+   "a": "Education & public mental health",
+   "b": "Mood, anxiety, stress & suicide",
+   "n": 12
+  },
+  {
+   "a": "AI for mental health",
+   "b": "Digital phenotyping & biomarkers",
+   "n": 11
+  },
+  {
+   "a": "Digital therapeutics & immersive care",
+   "b": "Mood, anxiety, stress & suicide",
+   "n": 10
+  },
+  {
+   "a": "AI for mental health",
+   "b": "Sleep & circadian rhythms",
+   "n": 8
+  },
+  {
+   "a": "Education & public mental health",
+   "b": "Sleep & circadian rhythms",
+   "n": 6
+  },
+  {
+   "a": "AI for mental health",
+   "b": "Education & public mental health",
+   "n": 5
+  },
+  {
+   "a": "Digital therapeutics & immersive care",
+   "b": "Sleep & circadian rhythms",
+   "n": 3
+  },
+  {
+   "a": "Digital phenotyping & biomarkers",
+   "b": "Digital therapeutics & immersive care",
+   "n": 2
+  },
+  {
+   "a": "AI for mental health",
+   "b": "Digital therapeutics & immersive care",
+   "n": 2
+  },
+  {
+   "a": "Digital therapeutics & immersive care",
+   "b": "Psychosis & neurodevelopment",
+   "n": 2
+  },
+  {
+   "a": "Mood, anxiety, stress & suicide",
+   "b": "Psychosis & neurodevelopment",
+   "n": 2
+  },
+  {
+   "a": "Education & public mental health",
+   "b": "Psychosis & neurodevelopment",
+   "n": 1
+  },
+  {
+   "a": "AI for mental health",
+   "b": "Psychosis & neurodevelopment",
+   "n": 1
+  },
+  {
+   "a": "Digital phenotyping & biomarkers",
+   "b": "Psychosis & neurodevelopment",
+   "n": 1
+  },
+  {
+   "a": "Psychosis & neurodevelopment",
+   "b": "Sleep & circadian rhythms",
+   "n": 1
+  },
+  {
+   "a": "Digital phenotyping & biomarkers",
+   "b": "Education & public mental health",
+   "n": 1
+  },
+  {
+   "a": "Digital therapeutics & immersive care",
+   "b": "Education & public mental health",
+   "n": 1
+  }
+ ],
+ "unmatched_journal": []
 }

@@ -40,6 +40,8 @@ My research asks how the data people generate every day — from phones, wearabl
 
 {% include research_overview.liquid %}
 
+{% include research_profile.liquid %}
+
 The full overview — theme trends, collaborations, journals and most cited papers — is on the [lab page]({{ '/lab/' | relative_url }}#research-at-a-glance).
 
 I serve on the editorial boards of *BMC Psychiatry* and the *Journal of the Korean Medical Association*, and advise the Ministry of Food and Drug Safety and the Ministry of Health and Welfare on digital therapeutics and digital health.

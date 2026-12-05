@@ -22,6 +22,8 @@ nav_order: 6
 
 {% include research_overview.liquid lang="ko" %}
 
+{% include research_profile.liquid lang="ko" %}
+
 주제 변화, 공동연구, 게재 학술지, 최다 피인용 논문은 [연구실 페이지]({{ '/lab/' | relative_url }}#research-at-a-glance)에서 볼 수 있습니다.
 
 *BMC Psychiatry*와 대한의사협회지 편집위원으로 활동하며, 식품의약품안전처와 보건복지부의 디지털 치료기기·디지털헬스 자문을 맡고 있습니다.

@@ -33,6 +33,8 @@ Current projects and funding are listed in the [CV]({{ '/cv/' | relative_url }})
 
 {% include research_overview.liquid mode="full" %}
 
+{% include research_profile.liquid mode="full" %}
+
 ## Members
 
 <ul class="lab-members">
