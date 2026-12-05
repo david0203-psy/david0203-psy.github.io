@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "source": "Publication ledger (research-hub) + OpenAlex works API",
  "notes": "Counts cover peer-reviewed journal publications in the CV ledger. Citations, topics, FWCI and collaboration data come from OpenAlex for papers with a DOI and may differ from Scopus/SciVal.",
  "summary": {
@@ -7,7 +7,7 @@
   "with_doi_matched": 102,
   "citations": 2715,
   "h_index": 27,
-  "lead_share": 62,
+  "lead_share": 63,
   "fwci_mean": 3.87,
   "top10_share": 36,
   "countries": 6,
@@ -70,9 +70,9 @@
   4,
   5,
   6,
-  7,
+  8,
   11,
-  11
+  12
  ],
  "cites_by_year": {
   "years": [
