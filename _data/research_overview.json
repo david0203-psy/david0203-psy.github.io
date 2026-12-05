@@ -3,15 +3,15 @@
  "source": "Publication ledger (research-hub) + OpenAlex works API",
  "notes": "Counts cover peer-reviewed journal publications in the CV ledger. Citations, topics, FWCI and collaboration data come from OpenAlex for papers with a DOI and may differ from Scopus/SciVal.",
  "summary": {
-  "publications": 125,
-  "with_doi_matched": 102,
-  "citations": 2715,
+  "publications": 133,
+  "with_doi_matched": 110,
+  "citations": 2724,
   "h_index": 27,
   "lead_share": 63,
-  "fwci_mean": 3.87,
-  "top10_share": 36,
-  "countries": 6,
-  "recent5_publications": 64,
+  "fwci_mean": 3.67,
+  "top10_share": 34,
+  "countries": 7,
+  "recent5_publications": 72,
   "recent_from": 2022
  },
  "years": [
@@ -50,9 +50,9 @@
   6,
   9,
   7,
-  14,
-  16,
-  18
+  15,
+  19,
+  22
  ],
  "lead_by_year": [
   1,
@@ -70,9 +70,9 @@
   4,
   5,
   6,
-  8,
-  11,
-  12
+  9,
+  12,
+  15
  ],
  "cites_by_year": {
   "years": [
@@ -104,43 +104,43 @@
    208,
    204,
    307,
-   507,
-   756
+   511,
+   761
   ]
  },
  "themes": [
   {
    "name": "Mood, anxiety, stress & suicide",
+   "count": 63,
+   "by_year": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    2,
+    4,
+    8,
+    3,
+    5,
+    4,
+    3,
+    5,
+    2,
+    8,
+    5,
+    13
+   ]
+  },
+  {
+   "name": "Sleep & circadian rhythms",
    "count": 60,
    "by_year": [
     0,
     0,
     0,
     0,
-    1,
-    0,
-    2,
-    4,
-    8,
-    3,
-    5,
-    4,
-    3,
-    5,
-    2,
-    8,
-    5,
-    10
-   ]
-  },
-  {
-   "name": "Sleep & circadian rhythms",
-   "count": 58,
-   "by_year": [
-    0,
-    0,
-    0,
-    0,
     0,
     1,
     2,
@@ -152,14 +152,14 @@
     2,
     4,
     2,
+    8,
     7,
-    6,
     9
    ]
   },
   {
    "name": "Digital phenotyping & biomarkers",
-   "count": 24,
+   "count": 25,
    "by_year": [
     0,
     0,
@@ -177,13 +177,13 @@
     2,
     3,
     4,
-    4,
+    5,
     7
    ]
   },
   {
    "name": "Education & public mental health",
-   "count": 24,
+   "count": 25,
    "by_year": [
     0,
     0,
@@ -202,36 +202,36 @@
     2,
     4,
     4,
-    5
-   ]
-  },
-  {
-   "name": "AI for mental health",
-   "count": 21,
-   "by_year": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    2,
-    2,
-    3,
-    7,
     6
    ]
   },
   {
+   "name": "AI for mental health",
+   "count": 23,
+   "by_year": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    2,
+    3,
+    8,
+    7
+   ]
+  },
+  {
    "name": "Digital therapeutics & immersive care",
-   "count": 19,
+   "count": 20,
    "by_year": [
     0,
     0,
@@ -249,13 +249,13 @@
     2,
     2,
     1,
-    2,
+    3,
     4
    ]
   },
   {
    "name": "Psychosis & neurodevelopment",
-   "count": 11,
+   "count": 12,
    "by_year": [
     0,
     0,
@@ -274,12 +274,12 @@
     2,
     2,
     0,
-    0
+    1
    ]
   },
   {
    "name": "Other clinical psychiatry",
-   "count": 4,
+   "count": 6,
    "by_year": [
     1,
     0,
@@ -297,27 +297,27 @@
     0,
     1,
     0,
-    0,
-    0
+    1,
+    1
    ]
   }
  ],
  "subfields": [
   [
    "Experimental and Cognitive Psychology",
-   24
+   26
   ],
   [
    "Psychiatry and Mental health",
-   20
+   22
   ],
   [
    "Applied Psychology",
-   12
+   14
   ],
   [
    "Endocrine and Autonomic Systems",
-   9
+   10
   ],
   [
    "Clinical Psychology",
@@ -347,15 +347,15 @@
  "fields": [
   [
    "Psychology",
-   42
+   46
   ],
   [
    "Medicine",
-   35
+   37
   ],
   [
    "Neuroscience",
-   9
+   10
   ],
   [
    "Computer Science",
@@ -366,11 +366,11 @@
    5
   ],
   [
-   "Health Professions",
-   2
+   "Social Sciences",
+   3
   ],
   [
-   "Social Sciences",
+   "Health Professions",
    2
   ],
   [
@@ -388,11 +388,15 @@
    7
   ],
   [
+   "Frontiers in Psychiatry",
+   6
+  ],
+  [
    "Scientific Reports",
    6
   ],
   [
-   "Frontiers in Psychiatry",
+   "Chronobiology in Medicine",
    5
   ],
   [
@@ -412,32 +416,28 @@
    3
   ],
   [
-   "Chronobiology in Medicine",
-   2
-  ],
-  [
-   "Brain and Behavior",
-   2
+   "Journal of Korean Medical Association",
+   3
   ]
  ],
  "collaboration": [
   [
    "National",
-   67
+   70
   ],
   [
    "International",
-   19
+   20
   ],
   [
    "Institutional only",
-   16
+   20
   ]
  ],
  "countries": [
   [
    "KR",
-   102
+   110
   ],
   [
    "US",
@@ -458,12 +458,16 @@
   [
    "PH",
    1
+  ],
+  [
+   "AU",
+   1
   ]
  ],
  "institutions": [
   [
    "Korea University",
-   99
+   106
   ],
   [
    "Korea University Medical Center",
@@ -471,7 +475,7 @@
   ],
   [
    "Sungkyunkwan University",
-   15
+   16
   ],
   [
    "Chungnam National University",
@@ -490,11 +494,15 @@
    13
   ],
   [
+   "Korea University Anam Hospital",
+   11
+  ],
+  [
    "Ulsan National Institute of Science and Technology",
    11
   ],
   [
-   "Korea University Anam Hospital",
+   "Samsung Medical Center",
    10
   ],
   [
@@ -510,16 +518,12 @@
    9
   ],
   [
-   "Samsung Medical Center",
-   9
+   "Sun Moon University",
+   8
   ],
   [
    "Chonnam National University",
    8
-  ],
-  [
-   "Sun Moon University",
-   7
   ],
   [
    "Seoul National University Bundang Hospital",
@@ -529,22 +533,34 @@
  "keywords": [
   [
    "wearable devices",
-   18
+   20
+  ],
+  [
+   "sleep quality",
+   17
   ],
   [
    "major depressive disorder",
    15
   ],
   [
+   "digital phenotyping",
+   14
+  ],
+  [
    "mood disorders",
    14
   ],
   [
-   "sleep quality",
+   "depression",
    14
   ],
   [
-   "digital phenotyping",
+   "insomnia",
+   13
+  ],
+  [
+   "bipolar disorder",
    13
   ],
   [
@@ -552,20 +568,8 @@
    13
   ],
   [
-   "insomnia",
-   12
-  ],
-  [
-   "depression",
-   12
-  ],
-  [
-   "bipolar disorder",
-   11
-  ],
-  [
    "anxiety",
-   10
+   11
   ],
   [
    "South Korea",
@@ -584,7 +588,15 @@
    8
   ],
   [
+   "circadian rhythm disruption",
+   8
+  ],
+  [
    "bipolar I disorder",
+   8
+  ],
+  [
+   "digital therapeutics",
    8
   ],
   [
@@ -592,15 +604,15 @@
    8
   ],
   [
+   "sex differences",
+   7
+  ],
+  [
    "restless legs syndrome",
    7
   ],
   [
    "actigraphy",
-   6
-  ],
-  [
-   "circadian rhythm disruption",
    6
   ],
   [
@@ -612,11 +624,7 @@
    6
   ],
   [
-   "sex differences",
-   6
-  ],
-  [
-   "digital therapeutics",
+   "heart rate variability",
    6
   ],
   [
@@ -628,24 +636,20 @@
    5
   ],
   [
+   "Insomnia Severity Index",
+   5
+  ],
+  [
+   "Fitbit",
+   5
+  ],
+  [
    "schizophrenia",
    5
   ],
   [
    "clock genes",
    5
-  ],
-  [
-   "seasonal affective disorder",
-   5
-  ],
-  [
-   "single nucleotide polymorphisms",
-   5
-  ],
-  [
-   "depressive symptoms",
-   4
   ]
  ],
  "top_cited": [
@@ -1312,6 +1316,54 @@
    "journal": "Korean Journal of Stress Research",
    "year": 2018,
    "cites": 1
+  },
+  "10.3389/fpsyt.2025.1674826": {
+   "title": "Editorial: Addictive disorders and digital medicine: technology-based solutions for addictive disorders",
+   "journal": "Frontiers in Psychiatry",
+   "year": 2025,
+   "cites": 2
+  },
+  "10.1016/j.psychres.2026.117528": {
+   "title": "Assessment, intervention, and ethical considerations of artificial intelligence for depression and suicide risk: A scoping review",
+   "journal": "Psychiatry Research",
+   "year": 2026,
+   "cites": 0
+  },
+  "10.4069/whn.2026.08.03": {
+   "title": "Sex and gender in digital mental health: why the data are not neutral",
+   "journal": "Women s Health Nursing",
+   "year": 2026,
+   "cites": 0
+  },
+  "10.5124/jkma.25.0144": {
+   "title": "Non-pharmacological treatment for bipolar disorder from psychosocial treatment to digital therapy: a narrative review",
+   "journal": "Journal of Korean Medical Association",
+   "year": 2026,
+   "cites": 1
+  },
+  "10.33069/cim.2024.0038": {
+   "title": "Why Behavioral Medicine Is Critical for Circadian Health in the Digital Era?",
+   "journal": "Chronobiology in Medicine",
+   "year": 2024,
+   "cites": 2
+  },
+  "10.33069/cim.2025.0005": {
+   "title": "Development and Validation of a Wearable-Based Monitoring System for Predicting Psychiatric Crises in Inpatients: Study Protocol",
+   "journal": "Chronobiology in Medicine",
+   "year": 2025,
+   "cites": 3
+  },
+  "10.33069/cim.2025.0041": {
+   "title": "Feasibility and Preliminary Effectiveness of a Prototype Digital Therapeutic for Insomnia (LUIT-K): A Pilot Study",
+   "journal": "Chronobiology in Medicine",
+   "year": 2025,
+   "cites": 1
+  },
+  "10.5124/jkma.26.0018": {
+   "title": "Guest editorial introduction to the special issue on “The Present and Future of Bipolar Disorder: an Integrated Perspective on Diagnosis, Genetics, Pharmacotherapy, and Non-Pharmacological Interventions”",
+   "journal": "Journal of Korean Medical Association",
+   "year": 2026,
+   "cites": 0
   },
   "10.33069/cim.2026.0023": {
    "title": "Sleep Duration and Health Outcomes by Sex in the KoGES Ansan Cohort: A Cross-Sectional Interaction Analysis",
