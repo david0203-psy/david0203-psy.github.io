@@ -37,11 +37,13 @@ Current projects and funding are listed in the [CV]({{ '/cv/' | relative_url }})
 
 ## Members
 
-<ul class="lab-members">
-{% for m in lab.members %}{% if m.show %}
-  <li><strong>{{ m.name }}</strong> · {{ m.role }}<br><span class="lab-muted">{{ m.position }}</span></li>
+{% assign groups = "pi|Principal Investigator,faculty|Faculty,staff|Researchers,student|Student Researchers,alumni|Alumni" | split: "," %}
+{% for g in groups %}{% assign gk = g | split: "|" %}{% assign ms = lab.members | where: "group", gk[0] | where: "show", true %}{% if ms.size > 0 %}
+<h4 class="lab-group">{{ gk[1] }}</h4>
+<ul class="lab-members{% if gk[0] == 'alumni' %} lab-alumni{% endif %}">
+{% for m in ms %}  <li><strong>{{ m.name }}</strong>{% if m.name_ko %} <span class="lab-muted">({{ m.name_ko }})</span>{% endif %} · {{ m.role }}{% if m.position != "" %}<br><span class="lab-muted">{{ m.position }}</span>{% endif %}</li>
+{% endfor %}</ul>
 {% endif %}{% endfor %}
-</ul>
 
 We welcome researchers and students who want to work at the intersection of psychiatry, data science, and digital health. Please contact us by e-mail.
 
@@ -88,6 +90,8 @@ html[data-theme="dark"] .lab-emblem { background: #fff; border-radius: 8px; padd
 .lab-area-text, .lab-muted { color: var(--global-text-color-light); font-size: 0.92rem; }
 .lab-members { list-style: none; padding-left: 0; }
 .lab-members li { margin-bottom: 10px; }
+.lab-group { font-size: 1rem; font-weight: 600; margin: 1rem 0 0.4rem; }
+.lab-alumni li { margin-bottom: 4px; }
 .lab-collab { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; }
 @media (max-width: 640px) { .lab-collab { grid-template-columns: 1fr; } }
 </style>

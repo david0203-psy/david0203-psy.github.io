@@ -34,49 +34,108 @@ research_areas:
     papers: [10.2196/94034, 10.1016/j.identj.2026.109705]
 
 members:
+  # group: pi | faculty | staff | student | alumni   (show: false로 숨김)
+  # 영문 표기는 논문 표기를 따름; 논문 표기가 없는 경우 로마자 표기(본인 확인 전)
   - name: Chul-Hyun Cho
+    name_ko: 조철현
+    group: pi
     role: Principal Investigator
     position: Professor, Department of Psychiatry & Department of Biomedical Informatics, Korea University College of Medicine
     show: true
-  # --- 아래는 기존 Google Sites 명단(2026-12-04 이관). 바뀐 사람은 고치거나 show: false ---
-  - name: Seul-Ki Lee
-    role: Research Staff
+  - name: Sujin Kim
+    name_ko: 김수진
+    group: faculty
+    role: Clinical Professor
     position: Department of Psychiatry, Korea University College of Medicine
     show: true
-  - name: Sojin Yoon
-    role: Research Staff
-    position: Department of Psychiatry, Korea University College of Medicine; Ph.D. student, Department of Education, Korea University
+  - name: Seulki Lee
+    name_ko: 이슬기
+    group: staff
+    role: Researcher
+    position: Department of Psychiatry, Korea University College of Medicine
     show: true
-  - name: Seon-Min Kim
-    role: Research Staff
+  - name: Seonmin Kim
+    name_ko: 김선민
+    group: staff
+    role: Researcher
+    position: Department of Psychiatry, Korea University College of Medicine; graduate student, Department of Biomedical Informatics, Korea University College of Medicine
+    show: true
+  - name: Byeul Jang
+    name_ko: 장별
+    group: staff
+    role: Researcher
     position: Department of Psychiatry, Korea University College of Medicine
     show: true
   - name: Joo-an Cho
-    role: Research Staff
+    name_ko: 조주안
+    group: staff
+    role: Researcher
     position: Department of Psychiatry, Korea University College of Medicine
     show: true
-  - name: Jang Byeol
-    role: Research Staff
+  - name: Hyejin Jeon
+    name_ko: 전혜진
+    group: staff
+    role: Researcher
+    position: Department of Psychiatry, Korea University College of Medicine; graduate student, Department of Biomedical Informatics, Korea University College of Medicine
+    show: true
+  - name: Inji Jeong
+    name_ko: 정인지
+    group: staff
+    role: Researcher
+    position: Department of Psychiatry, Korea University College of Medicine
+    show: true
+  - name: Jihyun Hwang
+    name_ko: 황지현
+    group: staff
+    role: Researcher
+    position: Department of Psychiatry, Korea University College of Medicine
+    show: true
+  - name: Hyeran Hwang
+    name_ko: 황혜란
+    group: staff
+    role: Researcher
     position: Department of Psychiatry, Korea University College of Medicine
     show: true
   - name: Hyungju Kim
-    role: Student Research Staff
-    position: Ph.D. candidate, Department of Industrial and Management Engineering, Korea University
+    name_ko: 김형주
+    group: staff
+    role: Researcher
+    position: Department of Psychiatry, Korea University College of Medicine; graduate student, Department of Industrial and Management Engineering, Korea University
     show: true
-  - name: Jin-gyeong Jeong
-    role: Student Research Staff
+  - name: Dam Cho
+    name_ko: 조담
+    group: student
+    role: Medical Student Researcher
     position: Korea University College of Medicine
     show: true
-  - name: Yoonseo Jeon
-    role: Student Research Staff
-    position: Korea University College of Medicine
+  # 과거 구성원(현재 연구 참여 안 함)
+  - name: Seojin Yoon
+    name_ko: 윤서진
+    group: alumni
+    role: Former Student Researcher
+    position: ""
     show: true
   - name: Minji Kim
-    role: Student Research Staff
-    position: Korea University College of Medicine
+    name_ko: 김민지
+    group: alumni
+    role: Former Student Researcher
+    position: ""
+    show: true
+  - name: Jingyeong Jeong
+    name_ko: 정진경
+    group: alumni
+    role: Former Student Researcher
+    position: ""
+    show: true
+  - name: Yoonseo Jeon
+    name_ko: 전윤서
+    group: alumni
+    role: Former Student Researcher
+    position: ""
     show: true
   - name: Emma Matsushita
-    role: Visiting Student Research Staff
+    group: alumni
+    role: Former Visiting Student Researcher
     position: Keio University School of Medicine
     show: true
 
