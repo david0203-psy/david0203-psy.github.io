@@ -43,6 +43,10 @@ nav_order: 5
 .cv-body .row { display: grid; grid-template-columns: 9rem 1fr; gap: 12px; margin: 0 0 6px; }
 .cv-body .when { color: var(--global-text-color-light); font-size: 0.9rem; }
 .cv-body .role { font-size: 0.78rem; color: var(--global-text-color-light); border: 1px solid var(--global-divider-color); border-radius: 3px; padding: 0 4px; }
+.cv-body .au { display: inline-block; font-size: 0.74rem; font-weight: 600; border-radius: 3px; padding: 0 5px; margin-left: 3px; white-space: nowrap; }
+.cv-body .au-first { background: var(--global-theme-color); color: #fff; border: 1px solid var(--global-theme-color); }
+.cv-body .au-corr { color: var(--global-theme-color); border: 1px solid var(--global-theme-color); }
+.cv-body .auth-sum { color: var(--global-text-color-light); font-size: 0.85rem; margin: -0.2rem 0 0.5rem; }
 .cv-body ol.pubs li { margin-bottom: 6px; }
 .cv-body .count { color: var(--global-text-color-light); font-weight: 400; font-size: 0.95rem; }
 .cv-stamp { color: var(--global-text-color-light); font-size: 0.85rem; margin-top: 2rem; }

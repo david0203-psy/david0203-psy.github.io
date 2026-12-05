@@ -1,0 +1,7 @@
+{%- comment -%}
+  research-hub(tools/make_bib.py)가 넣은 cho_role(조철현 교수의 저자 역할: 제1·공동제1·단독·교신·공동교신)을
+  게재지 뒤에 배지로 붙인다. al-folio bib.liquid가 periodical을 만들기 직전에 이 파일을 include한다.
+{%- endcomment -%}
+{%- if entry.cho_role -%}
+  {%- capture entrytype -%}{{ entrytype }} <span class="cho-role">{{ entry.cho_role }}</span>{%- endcapture -%}
+{%- endif -%}
