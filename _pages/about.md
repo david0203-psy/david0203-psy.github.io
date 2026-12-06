@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Psychiatrist · Professor, Korea University College of Medicine · Director, Smart Healthcare Research Center
+subtitle: Psychiatrist · Professor, Korea University College of Medicine · Director, Smart Healthcare Research Group
 
 profile:
   align: right
@@ -25,7 +25,7 @@ latest_posts:
   enabled: false
 ---
 
-I am a psychiatrist and professor at **Korea University College of Medicine** and **Korea University Anam Hospital**, with joint appointments in the Departments of Psychiatry, Biomedical Informatics, and Medical Education. I direct the **Smart Healthcare Research Center** at Anam Hospital and lead the [DCSP Lab]({{ '/lab/' | relative_url }}) (Digital Convergence & Social Psychiatry Lab).
+I am a psychiatrist and professor at **Korea University College of Medicine** and **Korea University Anam Hospital**, with joint appointments in the Departments of Psychiatry, Biomedical Informatics, and Medical Education. I direct the **Smart Healthcare Research Group** at Anam Hospital and lead the [DCSP Lab]({{ '/dcsp-lab/' | relative_url }}) (Digital Convergence & Social Psychiatry Lab).
 
 My research asks how the data people generate every day — from phones, wearables, speech and sleep — can make psychiatric care earlier, more precise and more accessible, and how to turn those signals into tools that patients and clinicians can actually use.
 
@@ -42,7 +42,7 @@ My research asks how the data people generate every day — from phones, wearabl
 
 {% include research_profile.liquid %}
 
-The full overview — theme trends, collaborations, journals and most cited papers — is on the [lab page]({{ '/lab/' | relative_url }}#research-at-a-glance).
+The full overview — theme trends, collaborations, journals and most cited papers — is on the [lab page]({{ '/dcsp-lab/' | relative_url }}#research-at-a-glance).
 
 I serve on the editorial boards of *BMC Psychiatry* and the *Journal of the Korean Medical Association*, and advise the Ministry of Food and Drug Safety and the Ministry of Health and Welfare on digital therapeutics and digital health.
 
