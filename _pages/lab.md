@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /dcsp-lab/
-title: lab
+title: DCSP Lab
 description: Digital Convergence & Social Psychiatry Lab (DCSP Lab), Korea University
 nav: true
 nav_order: 3

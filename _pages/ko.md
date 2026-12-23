@@ -7,6 +7,8 @@ nav: true
 nav_order: 6
 ---
 
+{% include menu_tiles.liquid lang="ko" %}
+
 **조철현**은 정신건강의학과 전문의로, 고려대학교 의과대학 정신건강의학교실·의료정보학교실·의학교육학교실 교수이며 고려대학교 안암병원 스마트헬스케어 연구단장입니다. [DCSP Lab]({{ '/dcsp-lab/' | relative_url }})(Digital Convergence & Social Psychiatry Lab)을 이끌고 있습니다.
 
 휴대전화·웨어러블·음성·수면에서 매일 생기는 데이터로 정신건강 문제를 더 일찍, 더 정확하게 알아보고, 그 신호를 환자와 의료진이 실제로 쓸 수 있는 도구로 만드는 연구를 합니다.

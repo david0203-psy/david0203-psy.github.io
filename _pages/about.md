@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: Home
 permalink: /
 subtitle: Psychiatrist · Professor, Korea University College of Medicine · Director, Smart Healthcare Research Group
 

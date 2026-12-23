@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /cv/
-title: cv
+title: CV
 description: Curriculum vitae · 이력서 (public version, generated from research-hub)
 nav: true
 nav_order: 5

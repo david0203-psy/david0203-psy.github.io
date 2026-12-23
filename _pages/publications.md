@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
+title: Publications
 description: Journal articles and book chapters, newest first. Generated from the research-hub CV data with Crossref metadata.
 nav: true
 nav_order: 2
