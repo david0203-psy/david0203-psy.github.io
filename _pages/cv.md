@@ -2,7 +2,7 @@
 layout: page
 permalink: /cv/
 title: CV
-description: Curriculum vitae · 이력서 (public version, generated from research-hub)
+description: Curriculum vitae · 이력서
 nav: true
 nav_order: 5
 ---
@@ -41,6 +41,7 @@ nav_order: 5
 .cv-pdf { margin-left: auto; font-size: 0.9rem; }
 .cv-body h2 { font-size: 1.25rem; margin-top: 1.8rem; padding-bottom: 4px; border-bottom: 1px solid var(--global-divider-color); }
 .cv-body .row { display: grid; grid-template-columns: 9rem 1fr; gap: 12px; margin: 0 0 6px; }
+.cv-body .row.nowhen { display: block; }
 .cv-body .when { color: var(--global-text-color-light); font-size: 0.9rem; }
 .cv-body .role { font-size: 0.78rem; color: var(--global-text-color-light); border: 1px solid var(--global-divider-color); border-radius: 3px; padding: 0 4px; }
 .cv-body .au { display: inline-block; font-size: 0.74rem; font-weight: 600; border-radius: 3px; padding: 0 5px; margin-left: 3px; white-space: nowrap; }

@@ -1,0 +1,24 @@
+{% comment %} 최신 소식. 앞의 limit건만 보이고 나머지는 "Earlier news"로 접힘. 항목은 _news/ {% endcomment %}
+{% assign items = site.news | sort: 'date' | reverse %}
+{% assign n = include.limit | default: 4 %}
+{% assign n_total = items | size %}
+<div class="home-news">
+  {% for item in items limit: n %}
+    <div class="hn-row"><div class="hn-date">{{ item.date | date: '%b %Y' }}</div><div>{{ item.content | remove: '<p>' | remove: '</p>' }}</div></div>
+  {% endfor %}
+  {% if n_total > n %}
+  <details>
+    <summary>Earlier news</summary>
+    {% for item in items offset: n %}
+      <div class="hn-row"><div class="hn-date">{{ item.date | date: '%b %Y' }}</div><div>{{ item.content | remove: '<p>' | remove: '</p>' }}</div></div>
+    {% endfor %}
+  </details>
+  {% endif %}
+</div>
+<style>
+.home-news { margin: 0.6rem 0 1.6rem; }
+.hn-row { display: grid; grid-template-columns: 6rem 1fr; gap: 14px; margin-bottom: 14px; }
+.hn-date { font-weight: 500; }
+.home-news summary { cursor: pointer; color: var(--global-theme-color); margin-bottom: 14px; }
+@media (max-width: 576px) { .hn-row { grid-template-columns: 1fr; gap: 2px; } .hn-date { color: var(--global-text-color-light); font-size: 0.9rem; } }
+</style>

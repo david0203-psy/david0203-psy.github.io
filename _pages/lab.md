@@ -29,12 +29,6 @@ The **{{ lab.name }}** at Korea University studies where digital technology and 
 
 Current projects and funding are listed in the [CV]({{ '/cv/' | relative_url }}); all papers are on the [publications]({{ '/publications/' | relative_url }}) page.
 
-## Research at a glance
-
-{% include research_overview.liquid mode="full" %}
-
-{% include research_profile.liquid mode="full" %}
-
 ## Members
 
 {% assign groups = "pi|Principal Investigator,faculty|Faculty,staff|Researchers,student|Student Researchers,alumni|Alumni" | split: "," %}
@@ -46,6 +40,12 @@ Current projects and funding are listed in the [CV]({{ '/cv/' | relative_url }})
 {% endif %}{% endfor %}
 
 We welcome researchers and students who want to work at the intersection of psychiatry, data science, and digital health. Please contact us by e-mail.
+
+## Research at a glance
+
+{% include research_overview.liquid mode="full" %}
+
+{% include research_profile.liquid mode="full" %}
 
 ## Collaborators
 

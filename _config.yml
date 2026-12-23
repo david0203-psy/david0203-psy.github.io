@@ -108,9 +108,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+og_image: /assets/img/og-card.png # 링크 공유 미리보기 그림(1200x630)
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -236,6 +236,10 @@ exclude:
   - purgecss.config.js
   - README.md
   - readme_preview/
+  - requirements.txt
+  - SETUP.md
+  - test/
+  - tools/
   - gems/
   - migrations/
   - vendor
@@ -409,7 +413,7 @@ filtered_bibtex_keywords:
   ]
 
 # Maximum number of authors to be shown for each publication (more authors are visible on click)
-max_author_limit: 6
+max_author_limit: # 비워 두면 저자 전체 표시(본인 이름이 "N more authors"에 가려지지 않도록, 2026-12-23)
 more_authors_animation_delay: 10 # more authors are revealed on click using animation; smaller delay means faster animation
 
 # Enables publication thumbnails. If disabled, none of the publications will display thumbnails, even if specified in the bib entry.

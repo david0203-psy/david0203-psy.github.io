@@ -17,9 +17,7 @@ selected_papers: false # 대표 논문을 papers.bib에서 selected = {true}로 
 social: true
 
 announcements:
-  enabled: true
-  scrollable: true
-  limit: 10
+  enabled: false # 소식은 본문의 home_news.liquid에서 표시
 
 latest_posts:
   enabled: false
@@ -38,11 +36,15 @@ My research asks how the data people generate every day — from phones, wearabl
 
 ### Research at a glance
 
-{% include research_overview.liquid %}
+{% include research_overview.liquid mode="kpi" %}
 
-{% include research_profile.liquid %}
+<p class="see-more"><a href="{{ '/dcsp-lab/' | relative_url }}#research-at-a-glance">See the full overview — themes, journals, collaborations and most cited papers</a></p>
 
-The full overview — theme trends, collaborations, journals and most cited papers — is on the [lab page]({{ '/dcsp-lab/' | relative_url }}#research-at-a-glance).
+### News
+
+{% include home_news.liquid limit=4 %}
+
+### Service
 
 I serve on the editorial boards of *BMC Psychiatry* and the *Journal of the Korean Medical Association*, and advise the Ministry of Food and Drug Safety and the Ministry of Health and Welfare on digital therapeutics and digital health.
 
