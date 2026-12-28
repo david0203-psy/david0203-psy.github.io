@@ -47,6 +47,7 @@ nav_order: 5
 .cv-body .au { display: inline-block; font-size: 0.74rem; font-weight: 600; border-radius: 3px; padding: 0 5px; margin-left: 3px; white-space: nowrap; }
 .cv-body .au-first { background: var(--global-theme-color); color: #fff; border: 1px solid var(--global-theme-color); }
 .cv-body .au-corr { color: var(--global-theme-color); border: 1px solid var(--global-theme-color); }
+.cv-body .au-co { color: var(--global-text-color-light); border: 1px solid var(--global-text-color-light); font-weight: 500; }
 .cv-body .auth-sum { color: var(--global-text-color-light); font-size: 0.85rem; margin: -0.2rem 0 0.5rem; }
 .cv-body ol.pubs li { margin-bottom: 6px; }
 .cv-body .count { color: var(--global-text-color-light); font-weight: 400; font-size: 0.95rem; }
